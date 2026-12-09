@@ -1,0 +1,911 @@
+{
+  "seed": 2,
+  "cats": 12,
+  "horizon": 110,
+  "delay": 0,
+  "loss": 0.0,
+  "attack": "clean",
+  "tasks": [
+    {
+      "id": "J00_00",
+      "cat": 0,
+      "kind": "food",
+      "release": 0,
+      "deadline": 28,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J00_01",
+      "cat": 1,
+      "kind": "groom",
+      "release": 0,
+      "deadline": 28,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J00_02",
+      "cat": 2,
+      "kind": "play",
+      "release": 2,
+      "deadline": 30,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J00_03",
+      "cat": 3,
+      "kind": "food",
+      "release": 2,
+      "deadline": 30,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J00_04",
+      "cat": 4,
+      "kind": "groom",
+      "release": 4,
+      "deadline": 32,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J00_05",
+      "cat": 5,
+      "kind": "play",
+      "release": 4,
+      "deadline": 32,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J00_06",
+      "cat": 6,
+      "kind": "food",
+      "release": 4,
+      "deadline": 32,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J00_07",
+      "cat": 7,
+      "kind": "groom",
+      "release": 3,
+      "deadline": 31,
+      "priority": 3,
+      "duration": 7
+    },
+    {
+      "id": "J00_08",
+      "cat": 8,
+      "kind": "play",
+      "release": 4,
+      "deadline": 32,
+      "priority": 2,
+      "duration": 6
+    },
+    {
+      "id": "J00_09",
+      "cat": 9,
+      "kind": "food",
+      "release": 4,
+      "deadline": 32,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J00_10",
+      "cat": 10,
+      "kind": "groom",
+      "release": 4,
+      "deadline": 32,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J00_11",
+      "cat": 11,
+      "kind": "play",
+      "release": 0,
+      "deadline": 28,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J01_00",
+      "cat": 0,
+      "kind": "groom",
+      "release": 8,
+      "deadline": 36,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J01_01",
+      "cat": 1,
+      "kind": "play",
+      "release": 9,
+      "deadline": 37,
+      "priority": 2,
+      "duration": 6
+    },
+    {
+      "id": "J01_02",
+      "cat": 2,
+      "kind": "food",
+      "release": 9,
+      "deadline": 37,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J01_03",
+      "cat": 3,
+      "kind": "groom",
+      "release": 10,
+      "deadline": 38,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J01_04",
+      "cat": 4,
+      "kind": "play",
+      "release": 10,
+      "deadline": 38,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J01_05",
+      "cat": 5,
+      "kind": "food",
+      "release": 7,
+      "deadline": 35,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J01_06",
+      "cat": 6,
+      "kind": "groom",
+      "release": 6,
+      "deadline": 34,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J01_07",
+      "cat": 7,
+      "kind": "play",
+      "release": 8,
+      "deadline": 36,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J01_08",
+      "cat": 8,
+      "kind": "food",
+      "release": 7,
+      "deadline": 35,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J01_09",
+      "cat": 9,
+      "kind": "groom",
+      "release": 10,
+      "deadline": 38,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J01_10",
+      "cat": 10,
+      "kind": "play",
+      "release": 9,
+      "deadline": 37,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J01_11",
+      "cat": 11,
+      "kind": "food",
+      "release": 10,
+      "deadline": 38,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J02_00",
+      "cat": 0,
+      "kind": "play",
+      "release": 16,
+      "deadline": 44,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J02_01",
+      "cat": 1,
+      "kind": "food",
+      "release": 14,
+      "deadline": 42,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J02_02",
+      "cat": 2,
+      "kind": "groom",
+      "release": 15,
+      "deadline": 43,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J02_03",
+      "cat": 3,
+      "kind": "play",
+      "release": 15,
+      "deadline": 43,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J02_04",
+      "cat": 4,
+      "kind": "food",
+      "release": 16,
+      "deadline": 44,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J02_05",
+      "cat": 5,
+      "kind": "groom",
+      "release": 15,
+      "deadline": 43,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J02_06",
+      "cat": 6,
+      "kind": "play",
+      "release": 15,
+      "deadline": 43,
+      "priority": 2,
+      "duration": 6
+    },
+    {
+      "id": "J02_07",
+      "cat": 7,
+      "kind": "food",
+      "release": 15,
+      "deadline": 43,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J02_08",
+      "cat": 8,
+      "kind": "groom",
+      "release": 14,
+      "deadline": 42,
+      "priority": 3,
+      "duration": 7
+    },
+    {
+      "id": "J02_09",
+      "cat": 9,
+      "kind": "play",
+      "release": 15,
+      "deadline": 43,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J02_10",
+      "cat": 10,
+      "kind": "food",
+      "release": 14,
+      "deadline": 42,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J02_11",
+      "cat": 11,
+      "kind": "groom",
+      "release": 16,
+      "deadline": 44,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J03_00",
+      "cat": 0,
+      "kind": "food",
+      "release": 21,
+      "deadline": 49,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J03_01",
+      "cat": 1,
+      "kind": "groom",
+      "release": 20,
+      "deadline": 48,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J03_02",
+      "cat": 2,
+      "kind": "play",
+      "release": 22,
+      "deadline": 50,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J03_03",
+      "cat": 3,
+      "kind": "food",
+      "release": 20,
+      "deadline": 48,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J03_04",
+      "cat": 4,
+      "kind": "groom",
+      "release": 21,
+      "deadline": 49,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J03_05",
+      "cat": 5,
+      "kind": "play",
+      "release": 22,
+      "deadline": 50,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J03_06",
+      "cat": 6,
+      "kind": "food",
+      "release": 20,
+      "deadline": 48,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J03_07",
+      "cat": 7,
+      "kind": "groom",
+      "release": 19,
+      "deadline": 47,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J03_08",
+      "cat": 8,
+      "kind": "play",
+      "release": 18,
+      "deadline": 46,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J03_09",
+      "cat": 9,
+      "kind": "food",
+      "release": 20,
+      "deadline": 48,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J03_10",
+      "cat": 10,
+      "kind": "groom",
+      "release": 18,
+      "deadline": 46,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J03_11",
+      "cat": 11,
+      "kind": "play",
+      "release": 20,
+      "deadline": 48,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J04_00",
+      "cat": 0,
+      "kind": "groom",
+      "release": 25,
+      "deadline": 53,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J04_01",
+      "cat": 1,
+      "kind": "play",
+      "release": 24,
+      "deadline": 52,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J04_02",
+      "cat": 2,
+      "kind": "food",
+      "release": 24,
+      "deadline": 52,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J04_03",
+      "cat": 3,
+      "kind": "groom",
+      "release": 26,
+      "deadline": 54,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J04_04",
+      "cat": 4,
+      "kind": "play",
+      "release": 25,
+      "deadline": 53,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J04_05",
+      "cat": 5,
+      "kind": "food",
+      "release": 24,
+      "deadline": 52,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J04_06",
+      "cat": 6,
+      "kind": "groom",
+      "release": 24,
+      "deadline": 52,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J04_07",
+      "cat": 7,
+      "kind": "play",
+      "release": 24,
+      "deadline": 52,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J04_08",
+      "cat": 8,
+      "kind": "food",
+      "release": 24,
+      "deadline": 52,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J04_09",
+      "cat": 9,
+      "kind": "groom",
+      "release": 26,
+      "deadline": 54,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J04_10",
+      "cat": 10,
+      "kind": "play",
+      "release": 25,
+      "deadline": 53,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J04_11",
+      "cat": 11,
+      "kind": "food",
+      "release": 28,
+      "deadline": 56,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J05_00",
+      "cat": 0,
+      "kind": "play",
+      "release": 33,
+      "deadline": 61,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J05_01",
+      "cat": 1,
+      "kind": "food",
+      "release": 34,
+      "deadline": 62,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J05_02",
+      "cat": 2,
+      "kind": "groom",
+      "release": 31,
+      "deadline": 59,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J05_03",
+      "cat": 3,
+      "kind": "play",
+      "release": 30,
+      "deadline": 58,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J05_04",
+      "cat": 4,
+      "kind": "food",
+      "release": 32,
+      "deadline": 60,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J05_05",
+      "cat": 5,
+      "kind": "groom",
+      "release": 32,
+      "deadline": 60,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J05_06",
+      "cat": 6,
+      "kind": "play",
+      "release": 33,
+      "deadline": 61,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J05_07",
+      "cat": 7,
+      "kind": "food",
+      "release": 32,
+      "deadline": 60,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J05_08",
+      "cat": 8,
+      "kind": "groom",
+      "release": 34,
+      "deadline": 62,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J05_09",
+      "cat": 9,
+      "kind": "play",
+      "release": 32,
+      "deadline": 60,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J05_10",
+      "cat": 10,
+      "kind": "food",
+      "release": 34,
+      "deadline": 62,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J05_11",
+      "cat": 11,
+      "kind": "groom",
+      "release": 33,
+      "deadline": 61,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J06_00",
+      "cat": 0,
+      "kind": "food",
+      "release": 36,
+      "deadline": 64,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J06_01",
+      "cat": 1,
+      "kind": "groom",
+      "release": 38,
+      "deadline": 66,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J06_02",
+      "cat": 2,
+      "kind": "play",
+      "release": 36,
+      "deadline": 64,
+      "priority": 3,
+      "duration": 6
+    },
+    {
+      "id": "J06_03",
+      "cat": 3,
+      "kind": "food",
+      "release": 37,
+      "deadline": 65,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J06_04",
+      "cat": 4,
+      "kind": "groom",
+      "release": 39,
+      "deadline": 67,
+      "priority": 2,
+      "duration": 7
+    },
+    {
+      "id": "J06_05",
+      "cat": 5,
+      "kind": "play",
+      "release": 37,
+      "deadline": 65,
+      "priority": 2,
+      "duration": 6
+    },
+    {
+      "id": "J06_06",
+      "cat": 6,
+      "kind": "food",
+      "release": 38,
+      "deadline": 66,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J06_07",
+      "cat": 7,
+      "kind": "groom",
+      "release": 40,
+      "deadline": 68,
+      "priority": 3,
+      "duration": 7
+    },
+    {
+      "id": "J06_08",
+      "cat": 8,
+      "kind": "play",
+      "release": 36,
+      "deadline": 64,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J06_09",
+      "cat": 9,
+      "kind": "food",
+      "release": 36,
+      "deadline": 64,
+      "priority": 2,
+      "duration": 5
+    },
+    {
+      "id": "J06_10",
+      "cat": 10,
+      "kind": "groom",
+      "release": 36,
+      "deadline": 64,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J06_11",
+      "cat": 11,
+      "kind": "play",
+      "release": 37,
+      "deadline": 65,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J07_00",
+      "cat": 0,
+      "kind": "groom",
+      "release": 42,
+      "deadline": 70,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J07_01",
+      "cat": 1,
+      "kind": "play",
+      "release": 45,
+      "deadline": 73,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J07_02",
+      "cat": 2,
+      "kind": "food",
+      "release": 46,
+      "deadline": 74,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J07_03",
+      "cat": 3,
+      "kind": "groom",
+      "release": 43,
+      "deadline": 71,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J07_04",
+      "cat": 4,
+      "kind": "play",
+      "release": 45,
+      "deadline": 73,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J07_05",
+      "cat": 5,
+      "kind": "food",
+      "release": 44,
+      "deadline": 72,
+      "priority": 1,
+      "duration": 5
+    },
+    {
+      "id": "J07_06",
+      "cat": 6,
+      "kind": "groom",
+      "release": 46,
+      "deadline": 74,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J07_07",
+      "cat": 7,
+      "kind": "play",
+      "release": 46,
+      "deadline": 74,
+      "priority": 2,
+      "duration": 6
+    },
+    {
+      "id": "J07_08",
+      "cat": 8,
+      "kind": "food",
+      "release": 44,
+      "deadline": 72,
+      "priority": 3,
+      "duration": 5
+    },
+    {
+      "id": "J07_09",
+      "cat": 9,
+      "kind": "groom",
+      "release": 44,
+      "deadline": 72,
+      "priority": 1,
+      "duration": 7
+    },
+    {
+      "id": "J07_10",
+      "cat": 10,
+      "kind": "play",
+      "release": 43,
+      "deadline": 71,
+      "priority": 1,
+      "duration": 6
+    },
+    {
+      "id": "J07_11",
+      "cat": 11,
+      "kind": "food",
+      "release": 45,
+      "deadline": 73,
+      "priority": 3,
+      "duration": 5
+    }
+  ],
+  "stations": [
+    {
+      "id": "F1",
+      "kinds": [
+        "food"
+      ],
+      "speed": 1
+    },
+    {
+      "id": "G1",
+      "kinds": [
+        "groom"
+      ],
+      "speed": 1
+    },
+    {
+      "id": "P1",
+      "kinds": [
+        "play"
+      ],
+      "speed": 1
+    },
+    {
+      "id": "M1",
+      "kinds": [
+        "food",
+        "groom",
+        "play"
+      ],
+      "speed": 1.25
+    }
+  ],
+  "offline": [
+    30,
+    65
+  ],
+  "description": "Синтетическая модель котоприюта; такт условный"
+}

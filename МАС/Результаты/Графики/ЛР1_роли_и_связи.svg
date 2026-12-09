@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="584.39952pt" height="483.59952pt" viewBox="0 0 584.39952 483.59952" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T20:41:32.383248</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.0, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 483.59952 
+L 584.39952 483.59952 
+L 584.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.59999 136.988005 
+L 155.399875 136.988005 
+Q 162.239869 136.988005 162.239869 130.500229 
+L 162.239869 76.435427 
+Q 162.239869 69.947651 155.399875 69.947651 
+L 18.59999 69.947651 
+Q 11.759996 69.947651 11.759996 76.435427 
+L 11.759996 130.500229 
+Q 11.759996 136.988005 18.59999 136.988005 
+z
+" clip-path="url(#pcaa88981d8)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 218.099822 136.988005 
+L 360.599702 136.988005 
+Q 367.439697 136.988005 367.439697 130.500229 
+L 367.439697 76.435427 
+Q 367.439697 69.947651 360.599702 69.947651 
+L 218.099822 69.947651 
+Q 211.259828 69.947651 211.259828 76.435427 
+L 211.259828 130.500229 
+Q 211.259828 136.988005 218.099822 136.988005 
+z
+" clip-path="url(#pcaa88981d8)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 423.29965 136.988005 
+L 560.099534 136.988005 
+Q 566.939529 136.988005 566.939529 130.500229 
+L 566.939529 76.435427 
+Q 566.939529 69.947651 560.099534 69.947651 
+L 423.29965 69.947651 
+Q 416.459655 69.947651 416.459655 76.435427 
+L 416.459655 130.500229 
+Q 416.459655 136.988005 423.29965 136.988005 
+z
+" clip-path="url(#pcaa88981d8)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 132.599894 237.007888 
+L 451.799626 237.007888 
+Q 458.63962 237.007888 458.63962 230.520112 
+L 458.63962 184.565031 
+Q 458.63962 178.077254 451.799626 178.077254 
+L 132.599894 178.077254 
+Q 125.7599 178.077254 125.7599 184.565031 
+L 125.7599 230.520112 
+Q 125.7599 237.007888 132.599894 237.007888 
+z
+" clip-path="url(#pcaa88981d8)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(60.761652 100.387047)">Кошка C_i</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(26.444464 112.067359)">выбирает потребность</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(249.312262 100.526109)">Координатор A</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(239.449762 111.928297)">выбирает станцию</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(458.844123 100.387047)">Станция R_k</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'" transform="translate(440.938654 112.067359)">арбитраж и резерв</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="292.19976" y="210.387103" transform="rotate(-0 292.19976 210.387103)">Среда E: время, физическое обслуживание, аудит</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 163.100992 103.467828 
+Q 183.901183 103.467828 203.58334 103.467828 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 199.58334 101.467828 
+L 203.58334 103.467828 
+L 199.58334 105.467828 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 368.300819 103.467828 
+Q 389.10101 103.467828 408.783168 103.467828 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 404.783168 101.467828 
+L 408.783168 103.467828 
+L 404.783168 105.467828 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 88.840846 136.687867 
+Q 141.149289 158.883996 192.428523 180.643399 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 189.527553 177.239817 
+L 192.428523 180.643399 
+L 187.965075 180.922026 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 489.87416 136.72433 
+Q 440.398773 158.884636 391.943744 180.587918 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 396.411835 180.77809 
+L 391.943744 180.587918 
+L 394.776736 177.127548 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="16.370625" transform="rotate(-0 7.2 16.370625)">Диаграмма ролей</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 18.59999 423.416014 
+L 149.69988 423.416014 
+Q 156.539874 423.416014 156.539874 416.928238 
+L 156.539874 362.863436 
+Q 156.539874 356.37566 149.69988 356.37566 
+L 18.59999 356.37566 
+Q 11.759996 356.37566 11.759996 362.863436 
+L 11.759996 416.928238 
+Q 11.759996 423.416014 18.59999 423.416014 
+z
+" clip-path="url(#pceded18b29)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 223.799818 347.725292 
+L 354.899707 347.725292 
+Q 361.739701 347.725292 361.739701 341.237515 
+L 361.739701 297.985674 
+Q 361.739701 291.497898 354.899707 291.497898 
+L 223.799818 291.497898 
+Q 216.959823 291.497898 216.959823 297.985674 
+L 216.959823 341.237515 
+Q 216.959823 347.725292 223.799818 347.725292 
+z
+" clip-path="url(#pceded18b29)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 423.29965 423.416014 
+L 560.099534 423.416014 
+Q 566.939529 423.416014 566.939529 416.928238 
+L 566.939529 362.863436 
+Q 566.939529 356.37566 560.099534 356.37566 
+L 423.29965 356.37566 
+Q 416.459655 356.37566 416.459655 362.863436 
+L 416.459655 416.928238 
+Q 416.459655 423.416014 423.29965 423.416014 
+z
+" clip-path="url(#pceded18b29)" style="fill: #edf4ef; stroke: #3c7163; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="84.149935" y="392.516149" transform="rotate(-0 84.149935 392.516149)">Кошки C_i</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="289.349762" y="322.37097" transform="rotate(-0 289.349762 322.37097)">A (только центр)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="491.699592" y="392.516149" transform="rotate(-0 491.699592 392.516149)">Станции R_k</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 157.066317 361.756995 
+Q 183.90057 343.940278 209.803399 326.741985 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 205.364762 327.28834 
+L 209.803399 326.741985 
+L 207.577301 330.620707 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="183.899851" y="337.452979" transform="rotate(-0 183.899851 337.452979)">REQUEST</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 362.212219 326.207672 
+Q 386.250763 343.941553 409.389606 361.011702 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 407.358065 357.027629 
+L 409.389606 361.011702 
+L 404.983423 360.246492 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="386.249681" y="337.452979" transform="rotate(-0 386.249681 337.452979)">REQUEST</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 432.770107 351.523895 
+Q 383.342593 337.688991 356.552929 295.224141 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 356.995657 299.674309 
+L 356.552929 295.224141 
+L 360.3787 297.540059 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="394.799674" y="315.827058" transform="rotate(-0 394.799674 315.827058)">STATUS</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 163.10134 379.082877 
+Q 286.500158 379.082877 408.780943 379.082877 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 404.780943 377.082877 
+L 408.780943 379.082877 
+L 404.780943 381.082877 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="286.499765" y="372.5951" transform="rotate(-0 286.499765 372.5951)">REQUEST: распределённый режим</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 409.89819 425.037958 
+Q 286.499371 425.037958 164.218587 425.037958 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+    <path d="M 168.218587 427.037958 
+L 164.218587 425.037958 
+L 168.218587 423.037958 
+" style="fill: none; stroke: #3c7163; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle" x="286.499765" y="418.550182" transform="rotate(-0 286.499765 418.550182)">GRANT: оба режима</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start" x="21.449988" y="468.2898" transform="rotate(-0 21.449988 468.2898)">RELEASE используется в диверсионном испытании. Физические действия не являются сообщениями.</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start" x="7.2" y="254.140312" transform="rotate(-0 7.2 254.140312)">Ориентированный граф сообщений</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcaa88981d8">
+   <rect x="7.2" y="22.370625" width="569.99952" height="216.259208"/>
+  </clipPath>
+  <clipPath id="pceded18b29">
+   <rect x="7.2" y="260.140312" width="569.99952" height="216.259208"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "pages": 18,
+  "visual_review": "All 18 pages inspected; no clipping or overlap",
+  "files": [
+    {
+      "file": "Латяева_Мария_Б24-517_ЛР1.pdf",
+      "pages": 5,
+      "bytes": 1490583
+    },
+    {
+      "file": "Латяева_Мария_Б24-517_ЛР2.pdf",
+      "pages": 4,
+      "bytes": 1479225
+    },
+    {
+      "file": "Латяева_Мария_Б24-517_ЛР3.pdf",
+      "pages": 4,
+      "bytes": 1446977
+    },
+    {
+      "file": "Латяева_Мария_Б24-517_ЛР4.pdf",
+      "pages": 5,
+      "bytes": 1494526
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "scenarios": 28,
+  "checks": [
+    "load",
+    "switch",
+    "scrub",
+    "play",
+    "pause",
+    "reset"
+  ],
+  "method": "Node VM with minimal DOM; native browser was unavailable"
+}

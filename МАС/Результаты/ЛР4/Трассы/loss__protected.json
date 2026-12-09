@@ -1,0 +1,8107 @@
+{
+  "config": {
+    "seed": 0,
+    "cats": 12,
+    "horizon": 125,
+    "delay": 1,
+    "loss": 0.2,
+    "attack": "clean",
+    "tasks": [
+      {
+        "id": "J00_00",
+        "cat": 0,
+        "kind": "food",
+        "release": 3,
+        "deadline": 31,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J00_01",
+        "cat": 1,
+        "kind": "groom",
+        "release": 3,
+        "deadline": 31,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J00_02",
+        "cat": 2,
+        "kind": "play",
+        "release": 2,
+        "deadline": 30,
+        "priority": 3,
+        "duration": 6
+      },
+      {
+        "id": "J00_03",
+        "cat": 3,
+        "kind": "food",
+        "release": 3,
+        "deadline": 31,
+        "priority": 2,
+        "duration": 5
+      },
+      {
+        "id": "J00_04",
+        "cat": 4,
+        "kind": "groom",
+        "release": 3,
+        "deadline": 31,
+        "priority": 2,
+        "duration": 7
+      },
+      {
+        "id": "J00_05",
+        "cat": 5,
+        "kind": "play",
+        "release": 4,
+        "deadline": 32,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J00_06",
+        "cat": 6,
+        "kind": "food",
+        "release": 4,
+        "deadline": 32,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J00_07",
+        "cat": 7,
+        "kind": "groom",
+        "release": 2,
+        "deadline": 30,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J00_08",
+        "cat": 8,
+        "kind": "play",
+        "release": 0,
+        "deadline": 28,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J00_09",
+        "cat": 9,
+        "kind": "food",
+        "release": 4,
+        "deadline": 32,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J00_10",
+        "cat": 10,
+        "kind": "groom",
+        "release": 2,
+        "deadline": 30,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J00_11",
+        "cat": 11,
+        "kind": "play",
+        "release": 0,
+        "deadline": 28,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J01_00",
+        "cat": 0,
+        "kind": "groom",
+        "release": 11,
+        "deadline": 39,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J01_01",
+        "cat": 1,
+        "kind": "play",
+        "release": 12,
+        "deadline": 40,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J01_02",
+        "cat": 2,
+        "kind": "food",
+        "release": 10,
+        "deadline": 38,
+        "priority": 3,
+        "duration": 5
+      },
+      {
+        "id": "J01_03",
+        "cat": 3,
+        "kind": "groom",
+        "release": 10,
+        "deadline": 38,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J01_04",
+        "cat": 4,
+        "kind": "play",
+        "release": 12,
+        "deadline": 40,
+        "priority": 3,
+        "duration": 6
+      },
+      {
+        "id": "J01_05",
+        "cat": 5,
+        "kind": "food",
+        "release": 11,
+        "deadline": 39,
+        "priority": 2,
+        "duration": 5
+      },
+      {
+        "id": "J01_06",
+        "cat": 6,
+        "kind": "groom",
+        "release": 8,
+        "deadline": 36,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J01_07",
+        "cat": 7,
+        "kind": "play",
+        "release": 8,
+        "deadline": 36,
+        "priority": 3,
+        "duration": 6
+      },
+      {
+        "id": "J01_08",
+        "cat": 8,
+        "kind": "food",
+        "release": 8,
+        "deadline": 36,
+        "priority": 3,
+        "duration": 5
+      },
+      {
+        "id": "J01_09",
+        "cat": 9,
+        "kind": "groom",
+        "release": 10,
+        "deadline": 38,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J01_10",
+        "cat": 10,
+        "kind": "play",
+        "release": 10,
+        "deadline": 38,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J01_11",
+        "cat": 11,
+        "kind": "food",
+        "release": 9,
+        "deadline": 37,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J02_00",
+        "cat": 0,
+        "kind": "play",
+        "release": 17,
+        "deadline": 45,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J02_01",
+        "cat": 1,
+        "kind": "food",
+        "release": 17,
+        "deadline": 45,
+        "priority": 3,
+        "duration": 5
+      },
+      {
+        "id": "J02_02",
+        "cat": 2,
+        "kind": "groom",
+        "release": 16,
+        "deadline": 44,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J02_03",
+        "cat": 3,
+        "kind": "play",
+        "release": 18,
+        "deadline": 46,
+        "priority": 3,
+        "duration": 6
+      },
+      {
+        "id": "J02_04",
+        "cat": 4,
+        "kind": "food",
+        "release": 16,
+        "deadline": 44,
+        "priority": 2,
+        "duration": 5
+      },
+      {
+        "id": "J02_05",
+        "cat": 5,
+        "kind": "groom",
+        "release": 20,
+        "deadline": 48,
+        "priority": 2,
+        "duration": 7
+      },
+      {
+        "id": "J02_06",
+        "cat": 6,
+        "kind": "play",
+        "release": 16,
+        "deadline": 44,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J02_07",
+        "cat": 7,
+        "kind": "food",
+        "release": 20,
+        "deadline": 48,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J02_08",
+        "cat": 8,
+        "kind": "groom",
+        "release": 20,
+        "deadline": 48,
+        "priority": 2,
+        "duration": 7
+      },
+      {
+        "id": "J02_09",
+        "cat": 9,
+        "kind": "play",
+        "release": 19,
+        "deadline": 47,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J02_10",
+        "cat": 10,
+        "kind": "food",
+        "release": 20,
+        "deadline": 48,
+        "priority": 3,
+        "duration": 5
+      },
+      {
+        "id": "J02_11",
+        "cat": 11,
+        "kind": "groom",
+        "release": 18,
+        "deadline": 46,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J03_00",
+        "cat": 0,
+        "kind": "food",
+        "release": 26,
+        "deadline": 54,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J03_01",
+        "cat": 1,
+        "kind": "groom",
+        "release": 25,
+        "deadline": 53,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J03_02",
+        "cat": 2,
+        "kind": "play",
+        "release": 25,
+        "deadline": 53,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J03_03",
+        "cat": 3,
+        "kind": "food",
+        "release": 28,
+        "deadline": 56,
+        "priority": 2,
+        "duration": 5
+      },
+      {
+        "id": "J03_04",
+        "cat": 4,
+        "kind": "groom",
+        "release": 27,
+        "deadline": 55,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J03_05",
+        "cat": 5,
+        "kind": "play",
+        "release": 24,
+        "deadline": 52,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J03_06",
+        "cat": 6,
+        "kind": "food",
+        "release": 25,
+        "deadline": 53,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J03_07",
+        "cat": 7,
+        "kind": "groom",
+        "release": 24,
+        "deadline": 52,
+        "priority": 3,
+        "duration": 7
+      },
+      {
+        "id": "J03_08",
+        "cat": 8,
+        "kind": "play",
+        "release": 28,
+        "deadline": 56,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J03_09",
+        "cat": 9,
+        "kind": "food",
+        "release": 28,
+        "deadline": 56,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J03_10",
+        "cat": 10,
+        "kind": "groom",
+        "release": 25,
+        "deadline": 53,
+        "priority": 3,
+        "duration": 7
+      },
+      {
+        "id": "J03_11",
+        "cat": 11,
+        "kind": "play",
+        "release": 28,
+        "deadline": 56,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J04_00",
+        "cat": 0,
+        "kind": "groom",
+        "release": 35,
+        "deadline": 63,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J04_01",
+        "cat": 1,
+        "kind": "play",
+        "release": 35,
+        "deadline": 63,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J04_02",
+        "cat": 2,
+        "kind": "food",
+        "release": 32,
+        "deadline": 60,
+        "priority": 2,
+        "duration": 5
+      },
+      {
+        "id": "J04_03",
+        "cat": 3,
+        "kind": "groom",
+        "release": 36,
+        "deadline": 64,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J04_04",
+        "cat": 4,
+        "kind": "play",
+        "release": 35,
+        "deadline": 63,
+        "priority": 2,
+        "duration": 6
+      },
+      {
+        "id": "J04_05",
+        "cat": 5,
+        "kind": "food",
+        "release": 33,
+        "deadline": 61,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J04_06",
+        "cat": 6,
+        "kind": "groom",
+        "release": 32,
+        "deadline": 60,
+        "priority": 2,
+        "duration": 7
+      },
+      {
+        "id": "J04_07",
+        "cat": 7,
+        "kind": "play",
+        "release": 32,
+        "deadline": 60,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J04_08",
+        "cat": 8,
+        "kind": "food",
+        "release": 34,
+        "deadline": 62,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J04_09",
+        "cat": 9,
+        "kind": "groom",
+        "release": 34,
+        "deadline": 62,
+        "priority": 3,
+        "duration": 7
+      },
+      {
+        "id": "J04_10",
+        "cat": 10,
+        "kind": "play",
+        "release": 32,
+        "deadline": 60,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J04_11",
+        "cat": 11,
+        "kind": "food",
+        "release": 33,
+        "deadline": 61,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J05_00",
+        "cat": 0,
+        "kind": "play",
+        "release": 40,
+        "deadline": 68,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J05_01",
+        "cat": 1,
+        "kind": "food",
+        "release": 44,
+        "deadline": 72,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J05_02",
+        "cat": 2,
+        "kind": "groom",
+        "release": 40,
+        "deadline": 68,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J05_03",
+        "cat": 3,
+        "kind": "play",
+        "release": 41,
+        "deadline": 69,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J05_04",
+        "cat": 4,
+        "kind": "food",
+        "release": 43,
+        "deadline": 71,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J05_05",
+        "cat": 5,
+        "kind": "groom",
+        "release": 42,
+        "deadline": 70,
+        "priority": 1,
+        "duration": 7
+      },
+      {
+        "id": "J05_06",
+        "cat": 6,
+        "kind": "play",
+        "release": 40,
+        "deadline": 68,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J05_07",
+        "cat": 7,
+        "kind": "food",
+        "release": 41,
+        "deadline": 69,
+        "priority": 1,
+        "duration": 5
+      },
+      {
+        "id": "J05_08",
+        "cat": 8,
+        "kind": "groom",
+        "release": 40,
+        "deadline": 68,
+        "priority": 3,
+        "duration": 7
+      },
+      {
+        "id": "J05_09",
+        "cat": 9,
+        "kind": "play",
+        "release": 41,
+        "deadline": 69,
+        "priority": 1,
+        "duration": 6
+      },
+      {
+        "id": "J05_10",
+        "cat": 10,
+        "kind": "food",
+        "release": 40,
+        "deadline": 68,
+        "priority": 3,
+        "duration": 5
+      },
+      {
+        "id": "J05_11",
+        "cat": 11,
+        "kind": "groom",
+        "release": 44,
+        "deadline": 72,
+        "priority": 1,
+        "duration": 7
+      }
+    ],
+    "stations": [
+      {
+        "id": "F1",
+        "kinds": [
+          "food"
+        ],
+        "speed": 1
+      },
+      {
+        "id": "G1",
+        "kinds": [
+          "groom"
+        ],
+        "speed": 1
+      },
+      {
+        "id": "P1",
+        "kinds": [
+          "play"
+        ],
+        "speed": 1
+      }
+    ],
+    "offline": [
+      30,
+      65
+    ],
+    "description": "Синтетическая модель котоприюта; такт условный"
+  },
+  "options": {
+    "policy": "need_age",
+    "defense": true
+  },
+  "metrics": {
+    "total": 72,
+    "completed": 47,
+    "completion": 0.6527777777777778,
+    "on_time": 0.1388888888888889,
+    "urgent_on_time": 0.3076923076923077,
+    "delay": 65.34722222222223,
+    "messages": 227,
+    "dropped": 37,
+    "coordination_cost": 11.350000000000001,
+    "makespan": 125,
+    "fairness": 0.9068144499178982,
+    "conflicts": 46,
+    "unsafe": 0,
+    "honest_completion": 0.6666666666666666,
+    "detections": 6,
+    "busy_ticks": {
+      "F1": 72,
+      "G1": 82,
+      "P1": 80
+    },
+    "per_cat": [
+      3,
+      3,
+      2,
+      4,
+      3,
+      5,
+      4,
+      6,
+      5,
+      5,
+      5,
+      2
+    ],
+    "unfinished": [
+      "J02_02",
+      "J02_11",
+      "J03_00",
+      "J03_01",
+      "J03_02",
+      "J03_04",
+      "J03_11",
+      "J04_00",
+      "J04_01",
+      "J04_02",
+      "J04_03",
+      "J04_04",
+      "J04_06",
+      "J04_11",
+      "J05_00",
+      "J05_01",
+      "J05_02",
+      "J05_03",
+      "J05_04",
+      "J05_05",
+      "J05_06",
+      "J05_08",
+      "J05_09",
+      "J05_10",
+      "J05_11"
+    ]
+  },
+  "trace": [
+    {
+      "t": 0,
+      "event": "NEED",
+      "job": "J00_08",
+      "cat": 8,
+      "kind": "play"
+    },
+    {
+      "t": 0,
+      "event": "NEED",
+      "job": "J00_11",
+      "cat": 11,
+      "kind": "play"
+    },
+    {
+      "t": 0,
+      "event": "SEND",
+      "id": 1,
+      "src": "C8",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 0,
+      "event": "SEND",
+      "id": 2,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 1,
+      "event": "DELIVER",
+      "id": 1,
+      "src": "C8",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 1,
+      "event": "DELIVER",
+      "id": 2,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      }
+    },
+    {
+      "t": 1,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J00_08",
+        "J00_11"
+      ],
+      "winner": "J00_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 1,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J00_08",
+      "token": "P1:J00_08:1"
+    },
+    {
+      "t": 1,
+      "event": "SEND",
+      "id": 3,
+      "src": "P1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_08",
+        "token": "P1:J00_08:1"
+      },
+      "dropped": false
+    },
+    {
+      "t": 2,
+      "event": "NEED",
+      "job": "J00_02",
+      "cat": 2,
+      "kind": "play"
+    },
+    {
+      "t": 2,
+      "event": "NEED",
+      "job": "J00_07",
+      "cat": 7,
+      "kind": "groom"
+    },
+    {
+      "t": 2,
+      "event": "NEED",
+      "job": "J00_10",
+      "cat": 10,
+      "kind": "groom"
+    },
+    {
+      "t": 2,
+      "event": "DELIVER",
+      "id": 3,
+      "src": "P1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_08",
+        "token": "P1:J00_08:1"
+      }
+    },
+    {
+      "t": 2,
+      "event": "START",
+      "station": "P1",
+      "job": "J00_08",
+      "token": "P1:J00_08:1"
+    },
+    {
+      "t": 2,
+      "event": "SEND",
+      "id": 4,
+      "src": "C2",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_02",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 2,
+      "event": "SEND",
+      "id": 5,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_07",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 2,
+      "event": "SEND",
+      "id": 6,
+      "src": "C10",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_10",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 3,
+      "event": "NEED",
+      "job": "J00_00",
+      "cat": 0,
+      "kind": "food"
+    },
+    {
+      "t": 3,
+      "event": "NEED",
+      "job": "J00_01",
+      "cat": 1,
+      "kind": "groom"
+    },
+    {
+      "t": 3,
+      "event": "NEED",
+      "job": "J00_03",
+      "cat": 3,
+      "kind": "food"
+    },
+    {
+      "t": 3,
+      "event": "NEED",
+      "job": "J00_04",
+      "cat": 4,
+      "kind": "groom"
+    },
+    {
+      "t": 3,
+      "event": "DELIVER",
+      "id": 4,
+      "src": "C2",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_02",
+        "priority": 3
+      }
+    },
+    {
+      "t": 3,
+      "event": "SEND",
+      "id": 7,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 3,
+      "event": "SEND",
+      "id": 8,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 3,
+      "event": "SEND",
+      "id": 9,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_03",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 3,
+      "event": "SEND",
+      "id": 10,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_04",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 4,
+      "event": "NEED",
+      "job": "J00_05",
+      "cat": 5,
+      "kind": "play"
+    },
+    {
+      "t": 4,
+      "event": "NEED",
+      "job": "J00_06",
+      "cat": 6,
+      "kind": "food"
+    },
+    {
+      "t": 4,
+      "event": "NEED",
+      "job": "J00_09",
+      "cat": 9,
+      "kind": "food"
+    },
+    {
+      "t": 4,
+      "event": "DELIVER",
+      "id": 7,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 4,
+      "event": "DELIVER",
+      "id": 8,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 4,
+      "event": "DELIVER",
+      "id": 9,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_03",
+        "priority": 2
+      }
+    },
+    {
+      "t": 4,
+      "event": "DELIVER",
+      "id": 10,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_04",
+        "priority": 2
+      }
+    },
+    {
+      "t": 4,
+      "event": "SEND",
+      "id": 11,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 4,
+      "event": "SEND",
+      "id": 12,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 4,
+      "event": "SEND",
+      "id": 13,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 4,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J00_03",
+        "J00_00"
+      ],
+      "winner": "J00_03",
+      "policy": "need_age"
+    },
+    {
+      "t": 4,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J00_03",
+      "token": "F1:J00_03:4"
+    },
+    {
+      "t": 4,
+      "event": "SEND",
+      "id": 14,
+      "src": "F1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_03",
+        "token": "F1:J00_03:4"
+      },
+      "dropped": true
+    },
+    {
+      "t": 4,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J00_04",
+        "J00_01"
+      ],
+      "winner": "J00_04",
+      "policy": "need_age"
+    },
+    {
+      "t": 4,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J00_04",
+      "token": "G1:J00_04:4"
+    },
+    {
+      "t": 4,
+      "event": "SEND",
+      "id": 15,
+      "src": "G1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_04",
+        "token": "G1:J00_04:4"
+      },
+      "dropped": false
+    },
+    {
+      "t": 5,
+      "event": "DELIVER",
+      "id": 11,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 5,
+      "event": "DELIVER",
+      "id": 12,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 5,
+      "event": "DELIVER",
+      "id": 13,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 5,
+      "event": "DELIVER",
+      "id": 15,
+      "src": "G1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_04",
+        "token": "G1:J00_04:4"
+      }
+    },
+    {
+      "t": 5,
+      "event": "START",
+      "station": "G1",
+      "job": "J00_04",
+      "token": "G1:J00_04:4"
+    },
+    {
+      "t": 8,
+      "event": "NEED",
+      "job": "J01_06",
+      "cat": 6,
+      "kind": "groom"
+    },
+    {
+      "t": 8,
+      "event": "NEED",
+      "job": "J01_07",
+      "cat": 7,
+      "kind": "play"
+    },
+    {
+      "t": 8,
+      "event": "NEED",
+      "job": "J01_08",
+      "cat": 8,
+      "kind": "food"
+    },
+    {
+      "t": 8,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J00_08"
+    },
+    {
+      "t": 8,
+      "event": "SEND",
+      "id": 16,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_08",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 8,
+      "event": "SEND",
+      "id": 17,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 8,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J00_02",
+        "J00_11",
+        "J00_05"
+      ],
+      "winner": "J00_02",
+      "policy": "need_age"
+    },
+    {
+      "t": 8,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J00_02",
+      "token": "P1:J00_02:8"
+    },
+    {
+      "t": 8,
+      "event": "SEND",
+      "id": 18,
+      "src": "P1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_02",
+        "token": "P1:J00_02:8"
+      },
+      "dropped": true
+    },
+    {
+      "t": 9,
+      "event": "NEED",
+      "job": "J01_11",
+      "cat": 11,
+      "kind": "food"
+    },
+    {
+      "t": 9,
+      "event": "DELIVER",
+      "id": 16,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_08",
+        "priority": 3
+      }
+    },
+    {
+      "t": 9,
+      "event": "DELIVER",
+      "id": 17,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      }
+    },
+    {
+      "t": 10,
+      "event": "NEED",
+      "job": "J01_02",
+      "cat": 2,
+      "kind": "food"
+    },
+    {
+      "t": 10,
+      "event": "NEED",
+      "job": "J01_03",
+      "cat": 3,
+      "kind": "groom"
+    },
+    {
+      "t": 10,
+      "event": "NEED",
+      "job": "J01_09",
+      "cat": 9,
+      "kind": "groom"
+    },
+    {
+      "t": 10,
+      "event": "NEED",
+      "job": "J01_10",
+      "cat": 10,
+      "kind": "play"
+    },
+    {
+      "t": 10,
+      "event": "SEND",
+      "id": 19,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_07",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 10,
+      "event": "SEND",
+      "id": 20,
+      "src": "C10",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 10,
+      "event": "LEASE_EXPIRED",
+      "station": "F1",
+      "job": "J00_03"
+    },
+    {
+      "t": 10,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J01_08",
+        "J00_03",
+        "J00_00",
+        "J00_06",
+        "J00_09"
+      ],
+      "winner": "J01_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 10,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J01_08",
+      "token": "F1:J01_08:10"
+    },
+    {
+      "t": 10,
+      "event": "SEND",
+      "id": 21,
+      "src": "F1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_08",
+        "token": "F1:J01_08:10"
+      },
+      "dropped": false
+    },
+    {
+      "t": 11,
+      "event": "NEED",
+      "job": "J01_00",
+      "cat": 0,
+      "kind": "groom"
+    },
+    {
+      "t": 11,
+      "event": "NEED",
+      "job": "J01_05",
+      "cat": 5,
+      "kind": "food"
+    },
+    {
+      "t": 11,
+      "event": "DELIVER",
+      "id": 20,
+      "src": "C10",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 11,
+      "event": "DELIVER",
+      "id": 21,
+      "src": "F1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_08",
+        "token": "F1:J01_08:10"
+      }
+    },
+    {
+      "t": 11,
+      "event": "START",
+      "station": "F1",
+      "job": "J01_08",
+      "token": "F1:J01_08:10"
+    },
+    {
+      "t": 11,
+      "event": "SEND",
+      "id": 22,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 11,
+      "event": "SEND",
+      "id": 23,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 11,
+      "event": "SEND",
+      "id": 24,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_03",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 12,
+      "event": "NEED",
+      "job": "J01_01",
+      "cat": 1,
+      "kind": "play"
+    },
+    {
+      "t": 12,
+      "event": "NEED",
+      "job": "J01_04",
+      "cat": 4,
+      "kind": "play"
+    },
+    {
+      "t": 12,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J00_04"
+    },
+    {
+      "t": 12,
+      "event": "DELIVER",
+      "id": 22,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 12,
+      "event": "DELIVER",
+      "id": 23,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 12,
+      "event": "DELIVER",
+      "id": 24,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_03",
+        "priority": 2
+      }
+    },
+    {
+      "t": 12,
+      "event": "SEND",
+      "id": 25,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 12,
+      "event": "SEND",
+      "id": 26,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 12,
+      "event": "SEND",
+      "id": 27,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 12,
+      "event": "SEND",
+      "id": 28,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 12,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J00_10",
+        "J00_01"
+      ],
+      "winner": "J00_10",
+      "policy": "need_age"
+    },
+    {
+      "t": 12,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J00_10",
+      "token": "G1:J00_10:12"
+    },
+    {
+      "t": 12,
+      "event": "SEND",
+      "id": 29,
+      "src": "G1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_10",
+        "token": "G1:J00_10:12"
+      },
+      "dropped": false
+    },
+    {
+      "t": 13,
+      "event": "DELIVER",
+      "id": 25,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      }
+    },
+    {
+      "t": 13,
+      "event": "DELIVER",
+      "id": 26,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 13,
+      "event": "DELIVER",
+      "id": 27,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 13,
+      "event": "DELIVER",
+      "id": 28,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 13,
+      "event": "DELIVER",
+      "id": 29,
+      "src": "G1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_10",
+        "token": "G1:J00_10:12"
+      }
+    },
+    {
+      "t": 13,
+      "event": "START",
+      "station": "G1",
+      "job": "J00_10",
+      "token": "G1:J00_10:12"
+    },
+    {
+      "t": 14,
+      "event": "LEASE_EXPIRED",
+      "station": "P1",
+      "job": "J00_02"
+    },
+    {
+      "t": 14,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J00_02",
+        "J00_11",
+        "J01_04",
+        "J00_05"
+      ],
+      "winner": "J00_02",
+      "policy": "need_age"
+    },
+    {
+      "t": 14,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J00_02",
+      "token": "P1:J00_02:14"
+    },
+    {
+      "t": 14,
+      "event": "SEND",
+      "id": 30,
+      "src": "P1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_02",
+        "token": "P1:J00_02:14"
+      },
+      "dropped": false
+    },
+    {
+      "t": 15,
+      "event": "DELIVER",
+      "id": 30,
+      "src": "P1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_02",
+        "token": "P1:J00_02:14"
+      }
+    },
+    {
+      "t": 15,
+      "event": "START",
+      "station": "P1",
+      "job": "J00_02",
+      "token": "P1:J00_02:14"
+    },
+    {
+      "t": 16,
+      "event": "NEED",
+      "job": "J02_02",
+      "cat": 2,
+      "kind": "groom"
+    },
+    {
+      "t": 16,
+      "event": "NEED",
+      "job": "J02_04",
+      "cat": 4,
+      "kind": "food"
+    },
+    {
+      "t": 16,
+      "event": "NEED",
+      "job": "J02_06",
+      "cat": 6,
+      "kind": "play"
+    },
+    {
+      "t": 16,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J01_08"
+    },
+    {
+      "t": 16,
+      "event": "SEND",
+      "id": 31,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 16,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J00_03",
+        "J00_00",
+        "J00_06",
+        "J00_09"
+      ],
+      "winner": "J00_03",
+      "policy": "need_age"
+    },
+    {
+      "t": 16,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J00_03",
+      "token": "F1:J00_03:16"
+    },
+    {
+      "t": 16,
+      "event": "SEND",
+      "id": 32,
+      "src": "F1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_03",
+        "token": "F1:J00_03:16"
+      },
+      "dropped": false
+    },
+    {
+      "t": 17,
+      "event": "NEED",
+      "job": "J02_00",
+      "cat": 0,
+      "kind": "play"
+    },
+    {
+      "t": 17,
+      "event": "NEED",
+      "job": "J02_01",
+      "cat": 1,
+      "kind": "food"
+    },
+    {
+      "t": 17,
+      "event": "DELIVER",
+      "id": 31,
+      "src": "C11",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_11",
+        "priority": 2
+      }
+    },
+    {
+      "t": 17,
+      "event": "DELIVER",
+      "id": 32,
+      "src": "F1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_03",
+        "token": "F1:J00_03:16"
+      }
+    },
+    {
+      "t": 17,
+      "event": "START",
+      "station": "F1",
+      "job": "J00_03",
+      "token": "F1:J00_03:16"
+    },
+    {
+      "t": 18,
+      "event": "NEED",
+      "job": "J02_03",
+      "cat": 3,
+      "kind": "play"
+    },
+    {
+      "t": 18,
+      "event": "NEED",
+      "job": "J02_11",
+      "cat": 11,
+      "kind": "groom"
+    },
+    {
+      "t": 18,
+      "event": "SEND",
+      "id": 33,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 19,
+      "event": "NEED",
+      "job": "J02_09",
+      "cat": 9,
+      "kind": "play"
+    },
+    {
+      "t": 19,
+      "event": "DELIVER",
+      "id": 33,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 19,
+      "event": "SEND",
+      "id": 34,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 19,
+      "event": "SEND",
+      "id": 35,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 20,
+      "event": "NEED",
+      "job": "J02_05",
+      "cat": 5,
+      "kind": "groom"
+    },
+    {
+      "t": 20,
+      "event": "NEED",
+      "job": "J02_07",
+      "cat": 7,
+      "kind": "food"
+    },
+    {
+      "t": 20,
+      "event": "NEED",
+      "job": "J02_08",
+      "cat": 8,
+      "kind": "groom"
+    },
+    {
+      "t": 20,
+      "event": "NEED",
+      "job": "J02_10",
+      "cat": 10,
+      "kind": "food"
+    },
+    {
+      "t": 20,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J00_10"
+    },
+    {
+      "t": 20,
+      "event": "DELIVER",
+      "id": 34,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 36,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 37,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 38,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 39,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 40,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 41,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 20,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J00_07",
+        "J00_01"
+      ],
+      "winner": "J00_07",
+      "policy": "need_age"
+    },
+    {
+      "t": 20,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J00_07",
+      "token": "G1:J00_07:20"
+    },
+    {
+      "t": 20,
+      "event": "SEND",
+      "id": 42,
+      "src": "G1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_07",
+        "token": "G1:J00_07:20"
+      },
+      "dropped": false
+    },
+    {
+      "t": 21,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J00_02"
+    },
+    {
+      "t": 21,
+      "event": "DELIVER",
+      "id": 36,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      }
+    },
+    {
+      "t": 21,
+      "event": "DELIVER",
+      "id": 37,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 21,
+      "event": "DELIVER",
+      "id": 38,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 21,
+      "event": "DELIVER",
+      "id": 39,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 21,
+      "event": "DELIVER",
+      "id": 42,
+      "src": "G1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_07",
+        "token": "G1:J00_07:20"
+      }
+    },
+    {
+      "t": 21,
+      "event": "START",
+      "station": "G1",
+      "job": "J00_07",
+      "token": "G1:J00_07:20"
+    },
+    {
+      "t": 21,
+      "event": "SEND",
+      "id": 43,
+      "src": "C2",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_02",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 21,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J00_11",
+        "J01_04",
+        "J00_05"
+      ],
+      "winner": "J00_11",
+      "policy": "need_age"
+    },
+    {
+      "t": 21,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J00_11",
+      "token": "P1:J00_11:21"
+    },
+    {
+      "t": 21,
+      "event": "SEND",
+      "id": 44,
+      "src": "P1",
+      "dst": "C11",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_11",
+        "token": "P1:J00_11:21"
+      },
+      "dropped": false
+    },
+    {
+      "t": 22,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J00_03"
+    },
+    {
+      "t": 22,
+      "event": "DELIVER",
+      "id": 43,
+      "src": "C2",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_02",
+        "priority": 3
+      }
+    },
+    {
+      "t": 22,
+      "event": "DELIVER",
+      "id": 44,
+      "src": "P1",
+      "dst": "C11",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_11",
+        "token": "P1:J00_11:21"
+      }
+    },
+    {
+      "t": 22,
+      "event": "START",
+      "station": "P1",
+      "job": "J00_11",
+      "token": "P1:J00_11:21"
+    },
+    {
+      "t": 22,
+      "event": "SEND",
+      "id": 45,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_03",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 22,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J01_02",
+        "J00_00",
+        "J00_06",
+        "J00_09"
+      ],
+      "winner": "J01_02",
+      "policy": "need_age"
+    },
+    {
+      "t": 22,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J01_02",
+      "token": "F1:J01_02:22"
+    },
+    {
+      "t": 22,
+      "event": "SEND",
+      "id": 46,
+      "src": "F1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_02",
+        "token": "F1:J01_02:22"
+      },
+      "dropped": false
+    },
+    {
+      "t": 23,
+      "event": "DELIVER",
+      "id": 45,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_03",
+        "priority": 1
+      }
+    },
+    {
+      "t": 23,
+      "event": "DELIVER",
+      "id": 46,
+      "src": "F1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_02",
+        "token": "F1:J01_02:22"
+      }
+    },
+    {
+      "t": 23,
+      "event": "START",
+      "station": "F1",
+      "job": "J01_02",
+      "token": "F1:J01_02:22"
+    },
+    {
+      "t": 24,
+      "event": "NEED",
+      "job": "J03_05",
+      "cat": 5,
+      "kind": "play"
+    },
+    {
+      "t": 24,
+      "event": "NEED",
+      "job": "J03_07",
+      "cat": 7,
+      "kind": "groom"
+    },
+    {
+      "t": 25,
+      "event": "NEED",
+      "job": "J03_01",
+      "cat": 1,
+      "kind": "groom"
+    },
+    {
+      "t": 25,
+      "event": "NEED",
+      "job": "J03_02",
+      "cat": 2,
+      "kind": "play"
+    },
+    {
+      "t": 25,
+      "event": "NEED",
+      "job": "J03_06",
+      "cat": 6,
+      "kind": "food"
+    },
+    {
+      "t": 25,
+      "event": "NEED",
+      "job": "J03_10",
+      "cat": 10,
+      "kind": "groom"
+    },
+    {
+      "t": 26,
+      "event": "NEED",
+      "job": "J03_00",
+      "cat": 0,
+      "kind": "food"
+    },
+    {
+      "t": 27,
+      "event": "NEED",
+      "job": "J03_04",
+      "cat": 4,
+      "kind": "groom"
+    },
+    {
+      "t": 27,
+      "event": "SEND",
+      "id": 47,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 27,
+      "event": "SEND",
+      "id": 48,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "NEED",
+      "job": "J03_03",
+      "cat": 3,
+      "kind": "food"
+    },
+    {
+      "t": 28,
+      "event": "NEED",
+      "job": "J03_08",
+      "cat": 8,
+      "kind": "play"
+    },
+    {
+      "t": 28,
+      "event": "NEED",
+      "job": "J03_09",
+      "cat": 9,
+      "kind": "food"
+    },
+    {
+      "t": 28,
+      "event": "NEED",
+      "job": "J03_11",
+      "cat": 11,
+      "kind": "play"
+    },
+    {
+      "t": 28,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J00_07"
+    },
+    {
+      "t": 28,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J00_11"
+    },
+    {
+      "t": 28,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J01_02"
+    },
+    {
+      "t": 28,
+      "event": "DELIVER",
+      "id": 47,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 28,
+      "event": "DELIVER",
+      "id": 48,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 49,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 50,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 51,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 52,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 53,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_07",
+        "priority": 3
+      },
+      "dropped": true
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 54,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 55,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 56,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 57,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J00_00",
+        "J00_06",
+        "J00_09"
+      ],
+      "winner": "J00_00",
+      "policy": "need_age"
+    },
+    {
+      "t": 28,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J00_00",
+      "token": "F1:J00_00:28"
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 58,
+      "src": "F1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_00",
+        "token": "F1:J00_00:28"
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J00_01",
+        "J01_03",
+        "J02_08"
+      ],
+      "winner": "J00_01",
+      "policy": "need_age"
+    },
+    {
+      "t": 28,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J00_01",
+      "token": "G1:J00_01:28"
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 59,
+      "src": "G1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_01",
+        "token": "G1:J00_01:28"
+      },
+      "dropped": false
+    },
+    {
+      "t": 28,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J01_04",
+        "J00_05"
+      ],
+      "winner": "J01_04",
+      "policy": "need_age"
+    },
+    {
+      "t": 28,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J01_04",
+      "token": "P1:J01_04:28"
+    },
+    {
+      "t": 28,
+      "event": "SEND",
+      "id": 60,
+      "src": "P1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_04",
+        "token": "P1:J01_04:28"
+      },
+      "dropped": false
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 49,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 50,
+      "src": "C4",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_04",
+        "priority": 3
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 51,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 52,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 54,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 55,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 56,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 57,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 58,
+      "src": "F1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_00",
+        "token": "F1:J00_00:28"
+      }
+    },
+    {
+      "t": 29,
+      "event": "START",
+      "station": "F1",
+      "job": "J00_00",
+      "token": "F1:J00_00:28"
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 59,
+      "src": "G1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_01",
+        "token": "G1:J00_01:28"
+      }
+    },
+    {
+      "t": 29,
+      "event": "START",
+      "station": "G1",
+      "job": "J00_01",
+      "token": "G1:J00_01:28"
+    },
+    {
+      "t": 29,
+      "event": "DELIVER",
+      "id": 60,
+      "src": "P1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_04",
+        "token": "P1:J01_04:28"
+      }
+    },
+    {
+      "t": 29,
+      "event": "START",
+      "station": "P1",
+      "job": "J01_04",
+      "token": "P1:J01_04:28"
+    },
+    {
+      "t": 30,
+      "event": "SEND",
+      "id": 61,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_03",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 31,
+      "event": "DELIVER",
+      "id": 61,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_03",
+        "priority": 1
+      }
+    },
+    {
+      "t": 32,
+      "event": "NEED",
+      "job": "J04_02",
+      "cat": 2,
+      "kind": "food"
+    },
+    {
+      "t": 32,
+      "event": "NEED",
+      "job": "J04_06",
+      "cat": 6,
+      "kind": "groom"
+    },
+    {
+      "t": 32,
+      "event": "NEED",
+      "job": "J04_07",
+      "cat": 7,
+      "kind": "play"
+    },
+    {
+      "t": 32,
+      "event": "NEED",
+      "job": "J04_10",
+      "cat": 10,
+      "kind": "play"
+    },
+    {
+      "t": 33,
+      "event": "NEED",
+      "job": "J04_05",
+      "cat": 5,
+      "kind": "food"
+    },
+    {
+      "t": 33,
+      "event": "NEED",
+      "job": "J04_11",
+      "cat": 11,
+      "kind": "food"
+    },
+    {
+      "t": 34,
+      "event": "NEED",
+      "job": "J04_08",
+      "cat": 8,
+      "kind": "food"
+    },
+    {
+      "t": 34,
+      "event": "NEED",
+      "job": "J04_09",
+      "cat": 9,
+      "kind": "groom"
+    },
+    {
+      "t": 34,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J00_00"
+    },
+    {
+      "t": 34,
+      "event": "SEND",
+      "id": 62,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 34,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J00_06",
+        "J00_09",
+        "J01_11"
+      ],
+      "winner": "J00_06",
+      "policy": "need_age"
+    },
+    {
+      "t": 34,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J00_06",
+      "token": "F1:J00_06:34"
+    },
+    {
+      "t": 34,
+      "event": "SEND",
+      "id": 63,
+      "src": "F1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_06",
+        "token": "F1:J00_06:34"
+      },
+      "dropped": false
+    },
+    {
+      "t": 35,
+      "event": "NEED",
+      "job": "J04_00",
+      "cat": 0,
+      "kind": "groom"
+    },
+    {
+      "t": 35,
+      "event": "NEED",
+      "job": "J04_01",
+      "cat": 1,
+      "kind": "play"
+    },
+    {
+      "t": 35,
+      "event": "NEED",
+      "job": "J04_04",
+      "cat": 4,
+      "kind": "play"
+    },
+    {
+      "t": 35,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J01_04"
+    },
+    {
+      "t": 35,
+      "event": "DELIVER",
+      "id": 63,
+      "src": "F1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_06",
+        "token": "F1:J00_06:34"
+      }
+    },
+    {
+      "t": 35,
+      "event": "START",
+      "station": "F1",
+      "job": "J00_06",
+      "token": "F1:J00_06:34"
+    },
+    {
+      "t": 35,
+      "event": "SEND",
+      "id": 64,
+      "src": "C4",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_04",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 35,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J00_05",
+        "J01_10"
+      ],
+      "winner": "J00_05",
+      "policy": "need_age"
+    },
+    {
+      "t": 35,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J00_05",
+      "token": "P1:J00_05:35"
+    },
+    {
+      "t": 35,
+      "event": "SEND",
+      "id": 65,
+      "src": "P1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_05",
+        "token": "P1:J00_05:35"
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "NEED",
+      "job": "J04_03",
+      "cat": 3,
+      "kind": "groom"
+    },
+    {
+      "t": 36,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J00_01"
+    },
+    {
+      "t": 36,
+      "event": "DELIVER",
+      "id": 64,
+      "src": "C4",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_04",
+        "priority": 2
+      }
+    },
+    {
+      "t": 36,
+      "event": "DELIVER",
+      "id": 65,
+      "src": "P1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_05",
+        "token": "P1:J00_05:35"
+      }
+    },
+    {
+      "t": 36,
+      "event": "START",
+      "station": "P1",
+      "job": "J00_05",
+      "token": "P1:J00_05:35"
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 66,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 67,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 68,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_07",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 69,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 70,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 71,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 72,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 36,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J01_03",
+        "J02_08",
+        "J02_02"
+      ],
+      "winner": "J01_03",
+      "policy": "need_age"
+    },
+    {
+      "t": 36,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J01_03",
+      "token": "G1:J01_03:36"
+    },
+    {
+      "t": 36,
+      "event": "SEND",
+      "id": 73,
+      "src": "G1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_03",
+        "token": "G1:J01_03:36"
+      },
+      "dropped": false
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 66,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 67,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 68,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_07",
+        "priority": 3
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 69,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 70,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J00_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 72,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 37,
+      "event": "DELIVER",
+      "id": 73,
+      "src": "G1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_03",
+        "token": "G1:J01_03:36"
+      }
+    },
+    {
+      "t": 37,
+      "event": "START",
+      "station": "G1",
+      "job": "J01_03",
+      "token": "G1:J01_03:36"
+    },
+    {
+      "t": 40,
+      "event": "NEED",
+      "job": "J05_00",
+      "cat": 0,
+      "kind": "play"
+    },
+    {
+      "t": 40,
+      "event": "NEED",
+      "job": "J05_02",
+      "cat": 2,
+      "kind": "groom"
+    },
+    {
+      "t": 40,
+      "event": "NEED",
+      "job": "J05_06",
+      "cat": 6,
+      "kind": "play"
+    },
+    {
+      "t": 40,
+      "event": "NEED",
+      "job": "J05_08",
+      "cat": 8,
+      "kind": "groom"
+    },
+    {
+      "t": 40,
+      "event": "NEED",
+      "job": "J05_10",
+      "cat": 10,
+      "kind": "food"
+    },
+    {
+      "t": 40,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J00_06"
+    },
+    {
+      "t": 40,
+      "event": "SEND",
+      "id": 74,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 40,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J00_09",
+        "J02_04",
+        "J01_11"
+      ],
+      "winner": "J00_09",
+      "policy": "need_age"
+    },
+    {
+      "t": 40,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J00_09",
+      "token": "F1:J00_09:40"
+    },
+    {
+      "t": 40,
+      "event": "SEND",
+      "id": 75,
+      "src": "F1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_09",
+        "token": "F1:J00_09:40"
+      },
+      "dropped": false
+    },
+    {
+      "t": 41,
+      "event": "NEED",
+      "job": "J05_03",
+      "cat": 3,
+      "kind": "play"
+    },
+    {
+      "t": 41,
+      "event": "NEED",
+      "job": "J05_07",
+      "cat": 7,
+      "kind": "food"
+    },
+    {
+      "t": 41,
+      "event": "NEED",
+      "job": "J05_09",
+      "cat": 9,
+      "kind": "play"
+    },
+    {
+      "t": 41,
+      "event": "DELIVER",
+      "id": 74,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 41,
+      "event": "DELIVER",
+      "id": 75,
+      "src": "F1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J00_09",
+        "token": "F1:J00_09:40"
+      }
+    },
+    {
+      "t": 41,
+      "event": "START",
+      "station": "F1",
+      "job": "J00_09",
+      "token": "F1:J00_09:40"
+    },
+    {
+      "t": 42,
+      "event": "NEED",
+      "job": "J05_05",
+      "cat": 5,
+      "kind": "groom"
+    },
+    {
+      "t": 42,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J00_05"
+    },
+    {
+      "t": 42,
+      "event": "SEND",
+      "id": 76,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 42,
+      "event": "SEND",
+      "id": 77,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_05",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 42,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J01_07",
+        "J01_10",
+        "J01_01"
+      ],
+      "winner": "J01_07",
+      "policy": "need_age"
+    },
+    {
+      "t": 42,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J01_07",
+      "token": "P1:J01_07:42"
+    },
+    {
+      "t": 42,
+      "event": "SEND",
+      "id": 78,
+      "src": "P1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_07",
+        "token": "P1:J01_07:42"
+      },
+      "dropped": false
+    },
+    {
+      "t": 43,
+      "event": "NEED",
+      "job": "J05_04",
+      "cat": 4,
+      "kind": "food"
+    },
+    {
+      "t": 43,
+      "event": "DELIVER",
+      "id": 76,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 43,
+      "event": "DELIVER",
+      "id": 78,
+      "src": "P1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_07",
+        "token": "P1:J01_07:42"
+      }
+    },
+    {
+      "t": 43,
+      "event": "START",
+      "station": "P1",
+      "job": "J01_07",
+      "token": "P1:J01_07:42"
+    },
+    {
+      "t": 43,
+      "event": "SEND",
+      "id": 79,
+      "src": "C4",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_04",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 44,
+      "event": "NEED",
+      "job": "J05_01",
+      "cat": 1,
+      "kind": "food"
+    },
+    {
+      "t": 44,
+      "event": "NEED",
+      "job": "J05_11",
+      "cat": 11,
+      "kind": "groom"
+    },
+    {
+      "t": 44,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J01_03"
+    },
+    {
+      "t": 44,
+      "event": "DELIVER",
+      "id": 79,
+      "src": "C4",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_04",
+        "priority": 2
+      }
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 80,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 81,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 82,
+      "src": "C3",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_03",
+        "priority": 3
+      },
+      "dropped": true
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 83,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 84,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 85,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 44,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J01_06",
+        "J02_08",
+        "J01_00",
+        "J02_02"
+      ],
+      "winner": "J01_06",
+      "policy": "need_age"
+    },
+    {
+      "t": 44,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J01_06",
+      "token": "G1:J01_06:44"
+    },
+    {
+      "t": 44,
+      "event": "SEND",
+      "id": 86,
+      "src": "G1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_06",
+        "token": "G1:J01_06:44"
+      },
+      "dropped": false
+    },
+    {
+      "t": 45,
+      "event": "DELIVER",
+      "id": 81,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 45,
+      "event": "DELIVER",
+      "id": 84,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 45,
+      "event": "DELIVER",
+      "id": 85,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 45,
+      "event": "DELIVER",
+      "id": 86,
+      "src": "G1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_06",
+        "token": "G1:J01_06:44"
+      }
+    },
+    {
+      "t": 45,
+      "event": "START",
+      "station": "G1",
+      "job": "J01_06",
+      "token": "G1:J01_06:44"
+    },
+    {
+      "t": 46,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J00_09"
+    },
+    {
+      "t": 46,
+      "event": "SEND",
+      "id": 87,
+      "src": "C9",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 46,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J02_04",
+        "J01_11"
+      ],
+      "winner": "J02_04",
+      "policy": "need_age"
+    },
+    {
+      "t": 46,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J02_04",
+      "token": "F1:J02_04:46"
+    },
+    {
+      "t": 46,
+      "event": "SEND",
+      "id": 88,
+      "src": "F1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_04",
+        "token": "F1:J02_04:46"
+      },
+      "dropped": false
+    },
+    {
+      "t": 47,
+      "event": "DELIVER",
+      "id": 87,
+      "src": "C9",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 47,
+      "event": "DELIVER",
+      "id": 88,
+      "src": "F1",
+      "dst": "C4",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_04",
+        "token": "F1:J02_04:46"
+      }
+    },
+    {
+      "t": 47,
+      "event": "START",
+      "station": "F1",
+      "job": "J02_04",
+      "token": "F1:J02_04:46"
+    },
+    {
+      "t": 49,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J01_07"
+    },
+    {
+      "t": 49,
+      "event": "SEND",
+      "id": 89,
+      "src": "C7",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_07",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 49,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J01_10",
+        "J01_01"
+      ],
+      "winner": "J01_10",
+      "policy": "need_age"
+    },
+    {
+      "t": 49,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J01_10",
+      "token": "P1:J01_10:49"
+    },
+    {
+      "t": 49,
+      "event": "SEND",
+      "id": 90,
+      "src": "P1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_10",
+        "token": "P1:J01_10:49"
+      },
+      "dropped": true
+    },
+    {
+      "t": 50,
+      "event": "SEND",
+      "id": 91,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 50,
+      "event": "SEND",
+      "id": 92,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_05",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 51,
+      "event": "DELIVER",
+      "id": 91,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 52,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J01_06"
+    },
+    {
+      "t": 52,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J02_04"
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 93,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 94,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 95,
+      "src": "C3",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_03",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 96,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 97,
+      "src": "C6",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 98,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 99,
+      "src": "C11",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_11",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 52,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J01_11",
+      "token": "F1:J01_11:52"
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 100,
+      "src": "F1",
+      "dst": "C11",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_11",
+        "token": "F1:J01_11:52"
+      },
+      "dropped": false
+    },
+    {
+      "t": 52,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J01_09",
+        "J02_08",
+        "J01_00",
+        "J02_02"
+      ],
+      "winner": "J01_09",
+      "policy": "need_age"
+    },
+    {
+      "t": 52,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J01_09",
+      "token": "G1:J01_09:52"
+    },
+    {
+      "t": 52,
+      "event": "SEND",
+      "id": 101,
+      "src": "G1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_09",
+        "token": "G1:J01_09:52"
+      },
+      "dropped": false
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 93,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 94,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 95,
+      "src": "C3",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_03",
+        "priority": 3
+      }
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 96,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 97,
+      "src": "C6",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 100,
+      "src": "F1",
+      "dst": "C11",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_11",
+        "token": "F1:J01_11:52"
+      }
+    },
+    {
+      "t": 53,
+      "event": "START",
+      "station": "F1",
+      "job": "J01_11",
+      "token": "F1:J01_11:52"
+    },
+    {
+      "t": 53,
+      "event": "DELIVER",
+      "id": 101,
+      "src": "G1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_09",
+        "token": "G1:J01_09:52"
+      }
+    },
+    {
+      "t": 53,
+      "event": "START",
+      "station": "G1",
+      "job": "J01_09",
+      "token": "G1:J01_09:52"
+    },
+    {
+      "t": 55,
+      "event": "LEASE_EXPIRED",
+      "station": "P1",
+      "job": "J01_10"
+    },
+    {
+      "t": 55,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J02_03",
+        "J02_06",
+        "J01_10",
+        "J01_01"
+      ],
+      "winner": "J02_03",
+      "policy": "need_age"
+    },
+    {
+      "t": 55,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J02_03",
+      "token": "P1:J02_03:55"
+    },
+    {
+      "t": 55,
+      "event": "SEND",
+      "id": 102,
+      "src": "P1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_03",
+        "token": "P1:J02_03:55"
+      },
+      "dropped": false
+    },
+    {
+      "t": 56,
+      "event": "DELIVER",
+      "id": 102,
+      "src": "P1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_03",
+        "token": "P1:J02_03:55"
+      }
+    },
+    {
+      "t": 56,
+      "event": "START",
+      "station": "P1",
+      "job": "J02_03",
+      "token": "P1:J02_03:55"
+    },
+    {
+      "t": 56,
+      "event": "SEND",
+      "id": 103,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 57,
+      "event": "DELIVER",
+      "id": 103,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 57,
+      "event": "SEND",
+      "id": 104,
+      "src": "C7",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 58,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J01_11"
+    },
+    {
+      "t": 58,
+      "event": "DELIVER",
+      "id": 104,
+      "src": "C7",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 58,
+      "event": "SEND",
+      "id": 105,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 58,
+      "event": "SEND",
+      "id": 106,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_05",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 58,
+      "event": "SEND",
+      "id": 107,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 58,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J02_07",
+      "token": "F1:J02_07:58"
+    },
+    {
+      "t": 58,
+      "event": "SEND",
+      "id": 108,
+      "src": "F1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_07",
+        "token": "F1:J02_07:58"
+      },
+      "dropped": false
+    },
+    {
+      "t": 59,
+      "event": "DELIVER",
+      "id": 106,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_05",
+        "priority": 2
+      }
+    },
+    {
+      "t": 59,
+      "event": "DELIVER",
+      "id": 107,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 59,
+      "event": "DELIVER",
+      "id": 108,
+      "src": "F1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_07",
+        "token": "F1:J02_07:58"
+      }
+    },
+    {
+      "t": 59,
+      "event": "START",
+      "station": "F1",
+      "job": "J02_07",
+      "token": "F1:J02_07:58"
+    },
+    {
+      "t": 60,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J01_09"
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 109,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 110,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 111,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 112,
+      "src": "C6",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 113,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 114,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 60,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J02_08",
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J03_04"
+      ],
+      "winner": "J02_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 60,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J02_08",
+      "token": "G1:J02_08:60"
+    },
+    {
+      "t": 60,
+      "event": "SEND",
+      "id": 115,
+      "src": "G1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_08",
+        "token": "G1:J02_08:60"
+      },
+      "dropped": true
+    },
+    {
+      "t": 61,
+      "event": "DELIVER",
+      "id": 109,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 61,
+      "event": "DELIVER",
+      "id": 111,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 61,
+      "event": "DELIVER",
+      "id": 112,
+      "src": "C6",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 61,
+      "event": "DELIVER",
+      "id": 113,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 61,
+      "event": "DELIVER",
+      "id": 114,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 62,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J02_03"
+    },
+    {
+      "t": 62,
+      "event": "SEND",
+      "id": 116,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_03",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 62,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J02_06",
+        "J01_10",
+        "J01_01",
+        "J02_09"
+      ],
+      "winner": "J02_06",
+      "policy": "need_age"
+    },
+    {
+      "t": 62,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J02_06",
+      "token": "P1:J02_06:62"
+    },
+    {
+      "t": 62,
+      "event": "SEND",
+      "id": 117,
+      "src": "P1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_06",
+        "token": "P1:J02_06:62"
+      },
+      "dropped": false
+    },
+    {
+      "t": 63,
+      "event": "DELIVER",
+      "id": 116,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_03",
+        "priority": 2
+      }
+    },
+    {
+      "t": 63,
+      "event": "DELIVER",
+      "id": 117,
+      "src": "P1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_06",
+        "token": "P1:J02_06:62"
+      }
+    },
+    {
+      "t": 63,
+      "event": "START",
+      "station": "P1",
+      "job": "J02_06",
+      "token": "P1:J02_06:62"
+    },
+    {
+      "t": 64,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J02_07"
+    },
+    {
+      "t": 64,
+      "event": "SEND",
+      "id": 118,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_07",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 64,
+      "event": "SEND",
+      "id": 119,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 64,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J01_05",
+        "J03_03"
+      ],
+      "winner": "J01_05",
+      "policy": "need_age"
+    },
+    {
+      "t": 64,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J01_05",
+      "token": "F1:J01_05:64"
+    },
+    {
+      "t": 64,
+      "event": "SEND",
+      "id": 120,
+      "src": "F1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_05",
+        "token": "F1:J01_05:64"
+      },
+      "dropped": false
+    },
+    {
+      "t": 65,
+      "event": "DELIVER",
+      "id": 118,
+      "src": "C7",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_07",
+        "priority": 3
+      }
+    },
+    {
+      "t": 65,
+      "event": "DELIVER",
+      "id": 119,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 65,
+      "event": "DELIVER",
+      "id": 120,
+      "src": "F1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_05",
+        "token": "F1:J01_05:64"
+      }
+    },
+    {
+      "t": 65,
+      "event": "START",
+      "station": "F1",
+      "job": "J01_05",
+      "token": "F1:J01_05:64"
+    },
+    {
+      "t": 66,
+      "event": "SEND",
+      "id": 121,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 66,
+      "event": "SEND",
+      "id": 122,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 66,
+      "event": "LEASE_EXPIRED",
+      "station": "G1",
+      "job": "J02_08"
+    },
+    {
+      "t": 66,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J03_07",
+        "J02_08",
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J03_04"
+      ],
+      "winner": "J03_07",
+      "policy": "need_age"
+    },
+    {
+      "t": 66,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J03_07",
+      "token": "G1:J03_07:66"
+    },
+    {
+      "t": 66,
+      "event": "SEND",
+      "id": 123,
+      "src": "G1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_07",
+        "token": "G1:J03_07:66"
+      },
+      "dropped": false
+    },
+    {
+      "t": 67,
+      "event": "DELIVER",
+      "id": 121,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 67,
+      "event": "DELIVER",
+      "id": 123,
+      "src": "G1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_07",
+        "token": "G1:J03_07:66"
+      }
+    },
+    {
+      "t": 67,
+      "event": "START",
+      "station": "G1",
+      "job": "J03_07",
+      "token": "G1:J03_07:66"
+    },
+    {
+      "t": 68,
+      "event": "SEND",
+      "id": 124,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 68,
+      "event": "SEND",
+      "id": 125,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 68,
+      "event": "SEND",
+      "id": 126,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 68,
+      "event": "SEND",
+      "id": 127,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 68,
+      "event": "SEND",
+      "id": 128,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_09",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 69,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J02_06"
+    },
+    {
+      "t": 69,
+      "event": "DELIVER",
+      "id": 124,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 69,
+      "event": "DELIVER",
+      "id": 125,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 69,
+      "event": "DELIVER",
+      "id": 126,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 69,
+      "event": "DELIVER",
+      "id": 127,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 69,
+      "event": "SEND",
+      "id": 129,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_06",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 69,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J01_10",
+        "J01_01",
+        "J02_09"
+      ],
+      "winner": "J01_10",
+      "policy": "need_age"
+    },
+    {
+      "t": 69,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J01_10",
+      "token": "P1:J01_10:69"
+    },
+    {
+      "t": 69,
+      "event": "SEND",
+      "id": 130,
+      "src": "P1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_10",
+        "token": "P1:J01_10:69"
+      },
+      "dropped": false
+    },
+    {
+      "t": 70,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J01_05"
+    },
+    {
+      "t": 70,
+      "event": "DELIVER",
+      "id": 129,
+      "src": "C6",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_06",
+        "priority": 1
+      }
+    },
+    {
+      "t": 70,
+      "event": "DELIVER",
+      "id": 130,
+      "src": "P1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_10",
+        "token": "P1:J01_10:69"
+      }
+    },
+    {
+      "t": 70,
+      "event": "START",
+      "station": "P1",
+      "job": "J01_10",
+      "token": "P1:J01_10:69"
+    },
+    {
+      "t": 70,
+      "event": "SEND",
+      "id": 131,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_03",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 70,
+      "event": "SEND",
+      "id": 132,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_05",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 70,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J03_03",
+        "J03_06"
+      ],
+      "winner": "J03_03",
+      "policy": "need_age"
+    },
+    {
+      "t": 70,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J03_03",
+      "token": "F1:J03_03:70"
+    },
+    {
+      "t": 70,
+      "event": "SEND",
+      "id": 133,
+      "src": "F1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_03",
+        "token": "F1:J03_03:70"
+      },
+      "dropped": false
+    },
+    {
+      "t": 71,
+      "event": "DELIVER",
+      "id": 131,
+      "src": "C3",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_03",
+        "priority": 2
+      }
+    },
+    {
+      "t": 71,
+      "event": "DELIVER",
+      "id": 132,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_05",
+        "priority": 2
+      }
+    },
+    {
+      "t": 71,
+      "event": "DELIVER",
+      "id": 133,
+      "src": "F1",
+      "dst": "C3",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_03",
+        "token": "F1:J03_03:70"
+      }
+    },
+    {
+      "t": 71,
+      "event": "START",
+      "station": "F1",
+      "job": "J03_03",
+      "token": "F1:J03_03:70"
+    },
+    {
+      "t": 74,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J03_07"
+    },
+    {
+      "t": 74,
+      "event": "SEND",
+      "id": 134,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 74,
+      "event": "SEND",
+      "id": 135,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 74,
+      "event": "SEND",
+      "id": 136,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 74,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J02_05",
+        "J02_08",
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J03_04"
+      ],
+      "winner": "J02_05",
+      "policy": "need_age"
+    },
+    {
+      "t": 74,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J02_05",
+      "token": "G1:J02_05:74"
+    },
+    {
+      "t": 74,
+      "event": "SEND",
+      "id": 137,
+      "src": "G1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_05",
+        "token": "G1:J02_05:74"
+      },
+      "dropped": false
+    },
+    {
+      "t": 75,
+      "event": "DELIVER",
+      "id": 134,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 75,
+      "event": "DELIVER",
+      "id": 135,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 75,
+      "event": "DELIVER",
+      "id": 136,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 75,
+      "event": "DELIVER",
+      "id": 137,
+      "src": "G1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_05",
+        "token": "G1:J02_05:74"
+      }
+    },
+    {
+      "t": 75,
+      "event": "START",
+      "station": "G1",
+      "job": "J02_05",
+      "token": "G1:J02_05:74"
+    },
+    {
+      "t": 76,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J01_10"
+    },
+    {
+      "t": 76,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J03_03"
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 138,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 139,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 140,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 141,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 142,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 143,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 144,
+      "src": "C10",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_10",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J03_06",
+      "token": "F1:J03_06:76"
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 145,
+      "src": "F1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_06",
+        "token": "F1:J03_06:76"
+      },
+      "dropped": false
+    },
+    {
+      "t": 76,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J01_01",
+        "J02_09",
+        "J04_07"
+      ],
+      "winner": "J01_01",
+      "policy": "need_age"
+    },
+    {
+      "t": 76,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J01_01",
+      "token": "P1:J01_01:76"
+    },
+    {
+      "t": 76,
+      "event": "SEND",
+      "id": 146,
+      "src": "P1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_01",
+        "token": "P1:J01_01:76"
+      },
+      "dropped": false
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 138,
+      "src": "C1",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 139,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 140,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 141,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 142,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 143,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 144,
+      "src": "C10",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_10",
+        "priority": 3
+      }
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 145,
+      "src": "F1",
+      "dst": "C6",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_06",
+        "token": "F1:J03_06:76"
+      }
+    },
+    {
+      "t": 77,
+      "event": "START",
+      "station": "F1",
+      "job": "J03_06",
+      "token": "F1:J03_06:76"
+    },
+    {
+      "t": 77,
+      "event": "DELIVER",
+      "id": 146,
+      "src": "P1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_01",
+        "token": "P1:J01_01:76"
+      }
+    },
+    {
+      "t": 77,
+      "event": "START",
+      "station": "P1",
+      "job": "J01_01",
+      "token": "P1:J01_01:76"
+    },
+    {
+      "t": 82,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J02_05"
+    },
+    {
+      "t": 82,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J03_06"
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 147,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 148,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 149,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 150,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 151,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J02_10",
+      "token": "F1:J02_10:82"
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 152,
+      "src": "F1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_10",
+        "token": "F1:J02_10:82"
+      },
+      "dropped": false
+    },
+    {
+      "t": 82,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J02_08",
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J03_04",
+        "J04_03"
+      ],
+      "winner": "J02_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 82,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J02_08",
+      "token": "G1:J02_08:82"
+    },
+    {
+      "t": 82,
+      "event": "SEND",
+      "id": 153,
+      "src": "G1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_08",
+        "token": "G1:J02_08:82"
+      },
+      "dropped": false
+    },
+    {
+      "t": 83,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J01_01"
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 147,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 148,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 149,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 150,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 151,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 152,
+      "src": "F1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_10",
+        "token": "F1:J02_10:82"
+      }
+    },
+    {
+      "t": 83,
+      "event": "START",
+      "station": "F1",
+      "job": "J02_10",
+      "token": "F1:J02_10:82"
+    },
+    {
+      "t": 83,
+      "event": "DELIVER",
+      "id": 153,
+      "src": "G1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_08",
+        "token": "G1:J02_08:82"
+      }
+    },
+    {
+      "t": 83,
+      "event": "START",
+      "station": "G1",
+      "job": "J02_08",
+      "token": "G1:J02_08:82"
+    },
+    {
+      "t": 83,
+      "event": "SEND",
+      "id": 154,
+      "src": "C1",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_01",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 83,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J02_09",
+        "J03_05",
+        "J04_07"
+      ],
+      "winner": "J02_09",
+      "policy": "need_age"
+    },
+    {
+      "t": 83,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J02_09",
+      "token": "P1:J02_09:83"
+    },
+    {
+      "t": 83,
+      "event": "SEND",
+      "id": 155,
+      "src": "P1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_09",
+        "token": "P1:J02_09:83"
+      },
+      "dropped": false
+    },
+    {
+      "t": 84,
+      "event": "DELIVER",
+      "id": 154,
+      "src": "C1",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_01",
+        "priority": 3
+      }
+    },
+    {
+      "t": 84,
+      "event": "DELIVER",
+      "id": 155,
+      "src": "P1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_09",
+        "token": "P1:J02_09:83"
+      }
+    },
+    {
+      "t": 84,
+      "event": "START",
+      "station": "P1",
+      "job": "J02_09",
+      "token": "P1:J02_09:83"
+    },
+    {
+      "t": 84,
+      "event": "SEND",
+      "id": 156,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 84,
+      "event": "SEND",
+      "id": 157,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 84,
+      "event": "SEND",
+      "id": 158,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 85,
+      "event": "DELIVER",
+      "id": 156,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 88,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J02_10"
+    },
+    {
+      "t": 88,
+      "event": "SEND",
+      "id": 159,
+      "src": "C10",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_10",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 88,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J02_01",
+      "token": "F1:J02_01:88"
+    },
+    {
+      "t": 88,
+      "event": "SEND",
+      "id": 160,
+      "src": "F1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_01",
+        "token": "F1:J02_01:88"
+      },
+      "dropped": false
+    },
+    {
+      "t": 89,
+      "event": "DELIVER",
+      "id": 159,
+      "src": "C10",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_10",
+        "priority": 3
+      }
+    },
+    {
+      "t": 89,
+      "event": "DELIVER",
+      "id": 160,
+      "src": "F1",
+      "dst": "C1",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_01",
+        "token": "F1:J02_01:88"
+      }
+    },
+    {
+      "t": 89,
+      "event": "START",
+      "station": "F1",
+      "job": "J02_01",
+      "token": "F1:J02_01:88"
+    },
+    {
+      "t": 90,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J02_08"
+    },
+    {
+      "t": 90,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J02_09"
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 161,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 162,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 163,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 164,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 165,
+      "src": "C8",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_08",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 166,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 167,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J03_10",
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J04_06",
+        "J03_04",
+        "J04_03"
+      ],
+      "winner": "J03_10",
+      "policy": "need_age"
+    },
+    {
+      "t": 90,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J03_10",
+      "token": "G1:J03_10:90"
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 168,
+      "src": "G1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_10",
+        "token": "G1:J03_10:90"
+      },
+      "dropped": false
+    },
+    {
+      "t": 90,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J03_05",
+        "J04_07"
+      ],
+      "winner": "J03_05",
+      "policy": "need_age"
+    },
+    {
+      "t": 90,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J03_05",
+      "token": "P1:J03_05:90"
+    },
+    {
+      "t": 90,
+      "event": "SEND",
+      "id": 169,
+      "src": "P1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_05",
+        "token": "P1:J03_05:90"
+      },
+      "dropped": false
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 161,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 162,
+      "src": "C5",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 163,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 164,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 165,
+      "src": "C8",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_08",
+        "priority": 2
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 166,
+      "src": "C9",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 167,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 168,
+      "src": "G1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_10",
+        "token": "G1:J03_10:90"
+      }
+    },
+    {
+      "t": 91,
+      "event": "START",
+      "station": "G1",
+      "job": "J03_10",
+      "token": "G1:J03_10:90"
+    },
+    {
+      "t": 91,
+      "event": "DELIVER",
+      "id": 169,
+      "src": "P1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_05",
+        "token": "P1:J03_05:90"
+      }
+    },
+    {
+      "t": 91,
+      "event": "START",
+      "station": "P1",
+      "job": "J03_05",
+      "token": "P1:J03_05:90"
+    },
+    {
+      "t": 92,
+      "event": "SEND",
+      "id": 170,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 92,
+      "event": "SEND",
+      "id": 171,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 92,
+      "event": "SEND",
+      "id": 172,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 93,
+      "event": "DELIVER",
+      "id": 170,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 93,
+      "event": "DELIVER",
+      "id": 171,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      }
+    },
+    {
+      "t": 93,
+      "event": "DELIVER",
+      "id": 172,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 94,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J02_01"
+    },
+    {
+      "t": 94,
+      "event": "SEND",
+      "id": 173,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 94,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J03_09",
+      "token": "F1:J03_09:94"
+    },
+    {
+      "t": 94,
+      "event": "SEND",
+      "id": 174,
+      "src": "F1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_09",
+        "token": "F1:J03_09:94"
+      },
+      "dropped": false
+    },
+    {
+      "t": 95,
+      "event": "DELIVER",
+      "id": 174,
+      "src": "F1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_09",
+        "token": "F1:J03_09:94"
+      }
+    },
+    {
+      "t": 95,
+      "event": "START",
+      "station": "F1",
+      "job": "J03_09",
+      "token": "F1:J03_09:94"
+    },
+    {
+      "t": 97,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J03_05"
+    },
+    {
+      "t": 97,
+      "event": "SEND",
+      "id": 175,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 97,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J03_08",
+        "J04_07"
+      ],
+      "winner": "J03_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 97,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J03_08",
+      "token": "P1:J03_08:97"
+    },
+    {
+      "t": 97,
+      "event": "SEND",
+      "id": 176,
+      "src": "P1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_08",
+        "token": "P1:J03_08:97"
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J03_10"
+    },
+    {
+      "t": 98,
+      "event": "DELIVER",
+      "id": 175,
+      "src": "C5",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 98,
+      "event": "DELIVER",
+      "id": 176,
+      "src": "P1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_08",
+        "token": "P1:J03_08:97"
+      }
+    },
+    {
+      "t": 98,
+      "event": "START",
+      "station": "P1",
+      "job": "J03_08",
+      "token": "P1:J03_08:97"
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 177,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 178,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 179,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 180,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 181,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 98,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J01_00",
+        "J02_02",
+        "J02_11",
+        "J04_06",
+        "J03_04",
+        "J04_03"
+      ],
+      "winner": "J01_00",
+      "policy": "need_age"
+    },
+    {
+      "t": 98,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J01_00",
+      "token": "G1:J01_00:98"
+    },
+    {
+      "t": 98,
+      "event": "SEND",
+      "id": 182,
+      "src": "G1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_00",
+        "token": "G1:J01_00:98"
+      },
+      "dropped": false
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 177,
+      "src": "C0",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J01_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 178,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 179,
+      "src": "C7",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 180,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 181,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 99,
+      "event": "DELIVER",
+      "id": 182,
+      "src": "G1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J01_00",
+        "token": "G1:J01_00:98"
+      }
+    },
+    {
+      "t": 99,
+      "event": "START",
+      "station": "G1",
+      "job": "J01_00",
+      "token": "G1:J01_00:98"
+    },
+    {
+      "t": 100,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J03_09"
+    },
+    {
+      "t": 100,
+      "event": "SEND",
+      "id": 183,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 100,
+      "event": "SEND",
+      "id": 184,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 100,
+      "event": "SEND",
+      "id": 185,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 100,
+      "event": "SEND",
+      "id": 186,
+      "src": "C9",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_09",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 100,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J04_05",
+      "token": "F1:J04_05:100"
+    },
+    {
+      "t": 100,
+      "event": "SEND",
+      "id": 187,
+      "src": "F1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_05",
+        "token": "F1:J04_05:100"
+      },
+      "dropped": true
+    },
+    {
+      "t": 101,
+      "event": "DELIVER",
+      "id": 183,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 101,
+      "event": "DELIVER",
+      "id": 185,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 101,
+      "event": "DELIVER",
+      "id": 186,
+      "src": "C9",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_09",
+        "priority": 3
+      }
+    },
+    {
+      "t": 102,
+      "event": "SEND",
+      "id": 188,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 103,
+      "event": "DELIVER",
+      "id": 188,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 104,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J03_08"
+    },
+    {
+      "t": 104,
+      "event": "SEND",
+      "id": 189,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_08",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 104,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J04_07",
+        "J04_10"
+      ],
+      "winner": "J04_07",
+      "policy": "need_age"
+    },
+    {
+      "t": 104,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J04_07",
+      "token": "P1:J04_07:104"
+    },
+    {
+      "t": 104,
+      "event": "SEND",
+      "id": 190,
+      "src": "P1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_07",
+        "token": "P1:J04_07:104"
+      },
+      "dropped": false
+    },
+    {
+      "t": 105,
+      "event": "DELIVER",
+      "id": 189,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_08",
+        "priority": 1
+      }
+    },
+    {
+      "t": 105,
+      "event": "DELIVER",
+      "id": 190,
+      "src": "P1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_07",
+        "token": "P1:J04_07:104"
+      }
+    },
+    {
+      "t": 105,
+      "event": "START",
+      "station": "P1",
+      "job": "J04_07",
+      "token": "P1:J04_07:104"
+    },
+    {
+      "t": 106,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J01_00"
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 191,
+      "src": "C0",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 192,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": false
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 193,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 194,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 106,
+      "event": "LEASE_EXPIRED",
+      "station": "F1",
+      "job": "J04_05"
+    },
+    {
+      "t": 106,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J04_05",
+        "J04_08"
+      ],
+      "winner": "J04_05",
+      "policy": "need_age"
+    },
+    {
+      "t": 106,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J04_05",
+      "token": "F1:J04_05:106"
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 195,
+      "src": "F1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_05",
+        "token": "F1:J04_05:106"
+      },
+      "dropped": false
+    },
+    {
+      "t": 106,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J04_09",
+        "J02_02",
+        "J02_11",
+        "J04_06",
+        "J03_01",
+        "J03_04",
+        "J04_03"
+      ],
+      "winner": "J04_09",
+      "policy": "need_age"
+    },
+    {
+      "t": 106,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J04_09",
+      "token": "G1:J04_09:106"
+    },
+    {
+      "t": 106,
+      "event": "SEND",
+      "id": 196,
+      "src": "G1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_09",
+        "token": "G1:J04_09:106"
+      },
+      "dropped": false
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 191,
+      "src": "C0",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 192,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      }
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 193,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 194,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 195,
+      "src": "F1",
+      "dst": "C5",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_05",
+        "token": "F1:J04_05:106"
+      }
+    },
+    {
+      "t": 107,
+      "event": "START",
+      "station": "F1",
+      "job": "J04_05",
+      "token": "F1:J04_05:106"
+    },
+    {
+      "t": 107,
+      "event": "DELIVER",
+      "id": 196,
+      "src": "G1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_09",
+        "token": "G1:J04_09:106"
+      }
+    },
+    {
+      "t": 107,
+      "event": "START",
+      "station": "G1",
+      "job": "J04_09",
+      "token": "G1:J04_09:106"
+    },
+    {
+      "t": 108,
+      "event": "SEND",
+      "id": 197,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 108,
+      "event": "SEND",
+      "id": 198,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 108,
+      "event": "SEND",
+      "id": 199,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 109,
+      "event": "DELIVER",
+      "id": 197,
+      "src": "C2",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_02",
+        "priority": 1
+      }
+    },
+    {
+      "t": 109,
+      "event": "DELIVER",
+      "id": 199,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 110,
+      "event": "SEND",
+      "id": 200,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 111,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J04_07"
+    },
+    {
+      "t": 111,
+      "event": "DELIVER",
+      "id": 200,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 111,
+      "event": "SEND",
+      "id": 201,
+      "src": "C7",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_07",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 111,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J02_00",
+        "J04_10"
+      ],
+      "winner": "J02_00",
+      "policy": "need_age"
+    },
+    {
+      "t": 111,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J02_00",
+      "token": "P1:J02_00:111"
+    },
+    {
+      "t": 111,
+      "event": "SEND",
+      "id": 202,
+      "src": "P1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_00",
+        "token": "P1:J02_00:111"
+      },
+      "dropped": false
+    },
+    {
+      "t": 112,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J04_05"
+    },
+    {
+      "t": 112,
+      "event": "DELIVER",
+      "id": 201,
+      "src": "C7",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_07",
+        "priority": 1
+      }
+    },
+    {
+      "t": 112,
+      "event": "DELIVER",
+      "id": 202,
+      "src": "P1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_00",
+        "token": "P1:J02_00:111"
+      }
+    },
+    {
+      "t": 112,
+      "event": "START",
+      "station": "P1",
+      "job": "J02_00",
+      "token": "P1:J02_00:111"
+    },
+    {
+      "t": 112,
+      "event": "SEND",
+      "id": 203,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 112,
+      "event": "SEND",
+      "id": 204,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_08",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 112,
+      "event": "ARBITRATE",
+      "station": "F1",
+      "candidates": [
+        "J04_08",
+        "J05_07"
+      ],
+      "winner": "J04_08",
+      "policy": "need_age"
+    },
+    {
+      "t": 112,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J04_08",
+      "token": "F1:J04_08:112"
+    },
+    {
+      "t": 112,
+      "event": "SEND",
+      "id": 205,
+      "src": "F1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_08",
+        "token": "F1:J04_08:112"
+      },
+      "dropped": false
+    },
+    {
+      "t": 113,
+      "event": "DELIVER",
+      "id": 203,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 113,
+      "event": "DELIVER",
+      "id": 204,
+      "src": "C8",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_08",
+        "priority": 1
+      }
+    },
+    {
+      "t": 113,
+      "event": "DELIVER",
+      "id": 205,
+      "src": "F1",
+      "dst": "C8",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_08",
+        "token": "F1:J04_08:112"
+      }
+    },
+    {
+      "t": 113,
+      "event": "START",
+      "station": "F1",
+      "job": "J04_08",
+      "token": "F1:J04_08:112"
+    },
+    {
+      "t": 114,
+      "event": "COMPLETE",
+      "station": "G1",
+      "job": "J04_09"
+    },
+    {
+      "t": 114,
+      "event": "SEND",
+      "id": 206,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 114,
+      "event": "SEND",
+      "id": 207,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 114,
+      "event": "SEND",
+      "id": 208,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 114,
+      "event": "SEND",
+      "id": 209,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 114,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J02_02",
+        "J02_11",
+        "J04_06",
+        "J03_01",
+        "J03_04",
+        "J04_03",
+        "J05_05"
+      ],
+      "winner": "J02_02",
+      "policy": "need_age"
+    },
+    {
+      "t": 114,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J02_02",
+      "token": "G1:J02_02:114"
+    },
+    {
+      "t": 114,
+      "event": "SEND",
+      "id": 210,
+      "src": "G1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_02",
+        "token": "G1:J02_02:114"
+      },
+      "dropped": true
+    },
+    {
+      "t": 115,
+      "event": "DELIVER",
+      "id": 207,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 115,
+      "event": "DELIVER",
+      "id": 208,
+      "src": "C10",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_10",
+        "priority": 1
+      }
+    },
+    {
+      "t": 115,
+      "event": "DELIVER",
+      "id": 209,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 116,
+      "event": "SEND",
+      "id": 211,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 116,
+      "event": "SEND",
+      "id": 212,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": true
+    },
+    {
+      "t": 118,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J02_00"
+    },
+    {
+      "t": 118,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J04_08"
+    },
+    {
+      "t": 118,
+      "event": "SEND",
+      "id": 213,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_00",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 118,
+      "event": "SEND",
+      "id": 214,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 118,
+      "event": "SEND",
+      "id": 215,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_08",
+        "priority": 3
+      },
+      "dropped": false
+    },
+    {
+      "t": 118,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J05_07",
+      "token": "F1:J05_07:118"
+    },
+    {
+      "t": 118,
+      "event": "SEND",
+      "id": 216,
+      "src": "F1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J05_07",
+        "token": "F1:J05_07:118"
+      },
+      "dropped": false
+    },
+    {
+      "t": 118,
+      "event": "ARBITRATE",
+      "station": "P1",
+      "candidates": [
+        "J04_10",
+        "J05_09"
+      ],
+      "winner": "J04_10",
+      "policy": "need_age"
+    },
+    {
+      "t": 118,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J04_10",
+      "token": "P1:J04_10:118"
+    },
+    {
+      "t": 118,
+      "event": "SEND",
+      "id": 217,
+      "src": "P1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_10",
+        "token": "P1:J04_10:118"
+      },
+      "dropped": false
+    },
+    {
+      "t": 119,
+      "event": "DELIVER",
+      "id": 213,
+      "src": "C0",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_00",
+        "priority": 1
+      }
+    },
+    {
+      "t": 119,
+      "event": "DELIVER",
+      "id": 214,
+      "src": "C1",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_01",
+        "priority": 1
+      }
+    },
+    {
+      "t": 119,
+      "event": "DELIVER",
+      "id": 215,
+      "src": "C8",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_08",
+        "priority": 3
+      }
+    },
+    {
+      "t": 119,
+      "event": "DELIVER",
+      "id": 216,
+      "src": "F1",
+      "dst": "C7",
+      "kind": "GRANT",
+      "data": {
+        "job": "J05_07",
+        "token": "F1:J05_07:118"
+      }
+    },
+    {
+      "t": 119,
+      "event": "START",
+      "station": "F1",
+      "job": "J05_07",
+      "token": "F1:J05_07:118"
+    },
+    {
+      "t": 119,
+      "event": "DELIVER",
+      "id": 217,
+      "src": "P1",
+      "dst": "C10",
+      "kind": "GRANT",
+      "data": {
+        "job": "J04_10",
+        "token": "P1:J04_10:118"
+      }
+    },
+    {
+      "t": 119,
+      "event": "START",
+      "station": "P1",
+      "job": "J04_10",
+      "token": "P1:J04_10:118"
+    },
+    {
+      "t": 120,
+      "event": "SEND",
+      "id": 218,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_05",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 120,
+      "event": "LEASE_EXPIRED",
+      "station": "G1",
+      "job": "J02_02"
+    },
+    {
+      "t": 120,
+      "event": "ARBITRATE",
+      "station": "G1",
+      "candidates": [
+        "J02_02",
+        "J02_11",
+        "J05_08",
+        "J04_06",
+        "J03_01",
+        "J03_04",
+        "J04_03",
+        "J05_05"
+      ],
+      "winner": "J02_02",
+      "policy": "need_age"
+    },
+    {
+      "t": 120,
+      "event": "RESERVE",
+      "station": "G1",
+      "job": "J02_02",
+      "token": "G1:J02_02:120"
+    },
+    {
+      "t": 120,
+      "event": "SEND",
+      "id": 219,
+      "src": "G1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_02",
+        "token": "G1:J02_02:120"
+      },
+      "dropped": false
+    },
+    {
+      "t": 121,
+      "event": "DELIVER",
+      "id": 218,
+      "src": "C5",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_05",
+        "priority": 1
+      }
+    },
+    {
+      "t": 121,
+      "event": "DELIVER",
+      "id": 219,
+      "src": "G1",
+      "dst": "C2",
+      "kind": "GRANT",
+      "data": {
+        "job": "J02_02",
+        "token": "G1:J02_02:120"
+      }
+    },
+    {
+      "t": 121,
+      "event": "START",
+      "station": "G1",
+      "job": "J02_02",
+      "token": "G1:J02_02:120"
+    },
+    {
+      "t": 122,
+      "event": "SEND",
+      "id": 220,
+      "src": "C6",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_06",
+        "priority": 2
+      },
+      "dropped": true
+    },
+    {
+      "t": 122,
+      "event": "SEND",
+      "id": 221,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_09",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 122,
+      "event": "SEND",
+      "id": 222,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 123,
+      "event": "DELIVER",
+      "id": 221,
+      "src": "C9",
+      "dst": "P1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_09",
+        "priority": 1
+      }
+    },
+    {
+      "t": 123,
+      "event": "DELIVER",
+      "id": 222,
+      "src": "C11",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J02_11",
+        "priority": 1
+      }
+    },
+    {
+      "t": 124,
+      "event": "COMPLETE",
+      "station": "F1",
+      "job": "J05_07"
+    },
+    {
+      "t": 124,
+      "event": "SEND",
+      "id": 223,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 124,
+      "event": "SEND",
+      "id": 224,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      },
+      "dropped": false
+    },
+    {
+      "t": 124,
+      "event": "RESERVE",
+      "station": "F1",
+      "job": "J03_00",
+      "token": "F1:J03_00:124"
+    },
+    {
+      "t": 124,
+      "event": "SEND",
+      "id": 225,
+      "src": "F1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_00",
+        "token": "F1:J03_00:124"
+      },
+      "dropped": false
+    },
+    {
+      "t": 125,
+      "event": "COMPLETE",
+      "station": "P1",
+      "job": "J04_10"
+    },
+    {
+      "t": 125,
+      "event": "DELIVER",
+      "id": 223,
+      "src": "C3",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J04_03",
+        "priority": 1
+      }
+    },
+    {
+      "t": 125,
+      "event": "DELIVER",
+      "id": 224,
+      "src": "C4",
+      "dst": "G1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J03_04",
+        "priority": 1
+      }
+    },
+    {
+      "t": 125,
+      "event": "DELIVER",
+      "id": 225,
+      "src": "F1",
+      "dst": "C0",
+      "kind": "GRANT",
+      "data": {
+        "job": "J03_00",
+        "token": "F1:J03_00:124"
+      }
+    },
+    {
+      "t": 125,
+      "event": "START",
+      "station": "F1",
+      "job": "J03_00",
+      "token": "F1:J03_00:124"
+    },
+    {
+      "t": 125,
+      "event": "SEND",
+      "id": 226,
+      "src": "C10",
+      "dst": "F1",
+      "kind": "REQUEST",
+      "data": {
+        "job": "J05_10",
+        "priority": 3
+      },
+      "dropped": true
+    },
+    {
+      "t": 125,
+      "event": "RESERVE",
+      "station": "P1",
+      "job": "J05_09",
+      "token": "P1:J05_09:125"
+    },
+    {
+      "t": 125,
+      "event": "SEND",
+      "id": 227,
+      "src": "P1",
+      "dst": "C9",
+      "kind": "GRANT",
+      "data": {
+        "job": "J05_09",
+        "token": "P1:J05_09:125"
+      },
+      "dropped": false
+    }
+  ]
+}

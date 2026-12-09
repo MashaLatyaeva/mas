@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "runs": 560,
+  "unique_rows": true,
+  "one_live_task_per_cat": true,
+  "protected_capacity_at_every_start": true,
+  "message_and_completion_counts": true,
+  "all_lab2_tasks_completed": true
+}
