@@ -419,11 +419,14 @@ def make_report(lab,pages):
                 lines(block[1],12,True,gap=6);md.append('\n### '+block[1])
             elif kind=='image':
                 path,caption,height=block[1:]
-                pix=fitz.Pixmap(str(path));width=min(485,height*pix.width/pix.height)
+                pix=fitz.Pixmap(str(path))
+                if pix.alpha:  # Figures have a white background. Omit the PDF transparency mask.
+                    pix=fitz.Pixmap(pix,0)
+                width=min(485,height*pix.width/pix.height)
                 actual=width*pix.height/pix.width
                 if y+actual+40>785:raise ValueError(f'Image overflow {lab}/{pi+1}')
                 rect=fitz.Rect(55+(485-width)/2,y,55+(485+width)/2,y+actual)
-                page.insert_image(rect,filename=str(path));y+=actual+7
+                page.insert_image(rect,pixmap=pix);y+=actual+7
                 lines(caption,9.5,gap=10)
                 md.append(f'![{caption}](../Результаты/Графики/{path.name})')
             elif kind=='table':
